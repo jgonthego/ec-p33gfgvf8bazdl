@@ -40,48 +40,27 @@ MAX_STRIKE_DIST, LONG_GAP_DAYS = 0.05, 8
 
 # Curated notable / high-volume names (edit weekly). Name shown on page.
 TICKERS = {
- # Mon Nov 23
- "A":"Agilent","HPE":"Hewlett Packard Enterprise","ZM":"Zoom Communications","J":"Jacobs Solutions",
- "SYM":"Symbotic","AMTM":"Amentum","SMTC":"Semtech","CENT":"Central Garden & Pet",
- # Tue Nov 24
- "HPQ":"HP Inc.","ADI":"Analog Devices","NTNX":"Nutanix","WDAY":"Workday","DLTR":"Dollar Tree",
- "SJM":"J.M. Smucker","DELL":"Dell Technologies","ADSK":"Autodesk","ANF":"Abercrombie & Fitch",
- "DY":"Dycom Industries","DKS":"Dick's Sporting Goods","BURL":"Burlington Stores","BBY":"Best Buy",
- "URBN":"Urban Outfitters","KSS":"Kohl's","AMBA":"Ambarella","CLSK":"CleanSpark","MDT":"Medtronic",
- # Wed Nov 25
- "DE":"Deere",
+ "CRM":"Salesforce", "SNOW":"Snowflake", "MRVL":"Marvell Technology",
+ "MDB":"MongoDB", "OKTA":"Okta", "NTAP":"NetApp",
+ "CRDO":"Credo Technology", "RBRK":"Rubrik", "DOCU":"Docusign",
+ "VEEV":"Veeva Systems", "PATH":"UiPath", "S":"SentinelOne",
+ "GWRE":"Guidewire Software", "ASAN":"Asana", "BOX":"Box",
+ "GTLB":"GitLab", "CPRT":"Copart", "KR":"Kroger",
+ "DG":"Dollar General", "ULTA":"Ulta Beauty", "M":"Macy's",
+ "AEO":"American Eagle Outfitters", "FIVE":"Five Below", "SIG":"Signet Jewelers",
+ "PVH":"PVH Corp.", "COO":"Cooper Companies", "HRL":"Hormel Foods",
+ "CBRL":"Cracker Barrel", "DCI":"Donaldson", "SAIC":"Science Applications International",
+ "HQY":"HealthEquity", "IOT":"Samsara",
 }
 
 # Candidate peers for correlation (same-sector names + broad/sector ETFs). Edit as TICKERS change.
-PEERS = {
- "A":["TMO","DHR","WAT","MTD","XLV","SPY"],"HPE":["CSCO","DELL","HPQ","NTAP","ANET","QQQ","SPY"],
- "ZM":["MSFT","TEAM","DOCU","RNG","IGV","QQQ","SPY"],"J":["ACM","PWR","KBR","FLR","XLI","SPY"],
- "SYM":["ROK","TER","ZBRA","EMR","XLI","SPY"],"AMTM":["LDOS","BAH","CACI","SAIC","XLI","SPY"],
- "SMTC":["MCHP","ON","TXN","SWKS","SMH","QQQ","SPY"],"CENT":["SMG","CLX","CHD","SPB","XLP","SPY"],
- "HPQ":["DELL","HPE","AAPL","XRX","QQQ","SPY"],"ADI":["TXN","MCHP","ON","QCOM","SMH","QQQ","SPY"],
- "NTNX":["MSFT","NTAP","PSTG","ORCL","IGV","QQQ","SPY"],"WDAY":["CRM","NOW","ADBE","ADP","IGV","QQQ","SPY"],
- "ADSK":["ADBE","PTC","CRM","NOW","IGV","QQQ","SPY"],"DLTR":["DG","WMT","TGT","COST","XLY","SPY"],
- "SJM":["CAG","GIS","KHC","HSY","XLP","SPY"],"DELL":["HPQ","HPE","SMCI","NTAP","QQQ","SPY"],
- "ANF":["AEO","URBN","GAP","TJX","ROST","XLY","SPY"],"DY":["PWR","MTZ","EME","ACM","XLI","SPY"],
- "DKS":["ASO","TSCO","NKE","LULU","XLY","SPY"],"BURL":["ROST","TJX","ANF","KSS","XLY","SPY"],
- "BBY":["AMZN","WMT","TGT","GME","XLY","SPY"],"URBN":["AEO","ANF","GAP","TJX","ROST","XLY","SPY"],
- "KSS":["M","TGT","WMT","BURL","XLY","SPY"],"AMBA":["QCOM","MCHP","ON","NVDA","SMH","QQQ","SPY"],
- "CLSK":["MARA","RIOT","COIN","HUT","QQQ","SPY"],"MDT":["ABT","SYK","BSX","JNJ","XLV","SPY"],
- "DE":["CAT","AGCO","PCAR","CMI","XLI","SPY"],
-}
-
+# Candidate correlation peers: same-group reporters + sector ETFs (connector result-size limits, Nov 2026).
+_X = {'CRM': ['SNOW', 'MDB', 'OKTA', 'DOCU', 'VEEV', 'PATH', 'S', 'GWRE', 'ASAN', 'BOX', 'GTLB', 'RBRK', 'IOT', 'IGV', 'QQQ'], 'SNOW': ['CRM', 'MDB', 'OKTA', 'DOCU', 'VEEV', 'PATH', 'S', 'GWRE', 'ASAN', 'BOX', 'GTLB', 'RBRK', 'IOT', 'IGV', 'QQQ'], 'MDB': ['CRM', 'SNOW', 'OKTA', 'DOCU', 'VEEV', 'PATH', 'S', 'GWRE', 'ASAN', 'BOX', 'GTLB', 'RBRK', 'IOT', 'IGV', 'QQQ'], 'OKTA': ['CRM', 'SNOW', 'MDB', 'DOCU', 'VEEV', 'PATH', 'S', 'GWRE', 'ASAN', 'BOX', 'GTLB', 'RBRK', 'IOT', 'IGV', 'QQQ'], 'DOCU': ['CRM', 'SNOW', 'MDB', 'OKTA', 'VEEV', 'PATH', 'S', 'GWRE', 'ASAN', 'BOX', 'GTLB', 'RBRK', 'IOT', 'IGV', 'QQQ'], 'VEEV': ['CRM', 'SNOW', 'MDB', 'OKTA', 'DOCU', 'PATH', 'S', 'GWRE', 'ASAN', 'BOX', 'GTLB', 'RBRK', 'IOT', 'IGV', 'QQQ'], 'PATH': ['CRM', 'SNOW', 'MDB', 'OKTA', 'DOCU', 'VEEV', 'S', 'GWRE', 'ASAN', 'BOX', 'GTLB', 'RBRK', 'IOT', 'IGV', 'QQQ'], 'S': ['CRM', 'SNOW', 'MDB', 'OKTA', 'DOCU', 'VEEV', 'PATH', 'GWRE', 'ASAN', 'BOX', 'GTLB', 'RBRK', 'IOT', 'IGV', 'QQQ'], 'GWRE': ['CRM', 'SNOW', 'MDB', 'OKTA', 'DOCU', 'VEEV', 'PATH', 'S', 'ASAN', 'BOX', 'GTLB', 'RBRK', 'IOT', 'IGV', 'QQQ'], 'ASAN': ['CRM', 'SNOW', 'MDB', 'OKTA', 'DOCU', 'VEEV', 'PATH', 'S', 'GWRE', 'BOX', 'GTLB', 'RBRK', 'IOT', 'IGV', 'QQQ'], 'BOX': ['CRM', 'SNOW', 'MDB', 'OKTA', 'DOCU', 'VEEV', 'PATH', 'S', 'GWRE', 'ASAN', 'GTLB', 'RBRK', 'IOT', 'IGV', 'QQQ'], 'GTLB': ['CRM', 'SNOW', 'MDB', 'OKTA', 'DOCU', 'VEEV', 'PATH', 'S', 'GWRE', 'ASAN', 'BOX', 'RBRK', 'IOT', 'IGV', 'QQQ'], 'RBRK': ['CRM', 'SNOW', 'MDB', 'OKTA', 'DOCU', 'VEEV', 'PATH', 'S', 'GWRE', 'ASAN', 'BOX', 'GTLB', 'IOT', 'IGV', 'QQQ'], 'IOT': ['CRM', 'SNOW', 'MDB', 'OKTA', 'DOCU', 'VEEV', 'PATH', 'S', 'GWRE', 'ASAN', 'BOX', 'GTLB', 'RBRK', 'IGV', 'QQQ'], 'MRVL': ['CRDO', 'NTAP', 'SMH', 'QQQ'], 'CRDO': ['MRVL', 'NTAP', 'SMH', 'QQQ'], 'NTAP': ['MRVL', 'CRDO', 'SMH', 'QQQ'], 'KR': ['DG', 'ULTA', 'M', 'AEO', 'FIVE', 'SIG', 'PVH', 'XLY', 'XLP'], 'DG': ['KR', 'ULTA', 'M', 'AEO', 'FIVE', 'SIG', 'PVH', 'XLY', 'XLP'], 'ULTA': ['KR', 'DG', 'M', 'AEO', 'FIVE', 'SIG', 'PVH', 'XLY', 'XLP'], 'M': ['KR', 'DG', 'ULTA', 'AEO', 'FIVE', 'SIG', 'PVH', 'XLY', 'XLP'], 'AEO': ['KR', 'DG', 'ULTA', 'M', 'FIVE', 'SIG', 'PVH', 'XLY', 'XLP'], 'FIVE': ['KR', 'DG', 'ULTA', 'M', 'AEO', 'SIG', 'PVH', 'XLY', 'XLP'], 'SIG': ['KR', 'DG', 'ULTA', 'M', 'AEO', 'FIVE', 'PVH', 'XLY', 'XLP'], 'PVH': ['KR', 'DG', 'ULTA', 'M', 'AEO', 'FIVE', 'SIG', 'XLY', 'XLP'], 'CPRT': ['DCI', 'SAIC', 'XLI'], 'DCI': ['CPRT', 'SAIC', 'XLI'], 'SAIC': ['CPRT', 'DCI', 'XLI'], 'COO': ['HQY', 'XLV'], 'HQY': ['COO', 'XLV'], 'HRL': ['CBRL', 'XLP', 'XLY'], 'CBRL': ['HRL', 'XLP', 'XLY']}
+PEERS = {s: sorted(set(_X.get(s, [])) | {"SPY"} - {s}) for s in TICKERS}
 ETFS = {"SPY","QQQ","IWM","DIA","XLF","KRE","KBE","KIE","XLI","XLE","XLV","XLK","XLY","XLP","XLU","XLB","XLC","SMH","IGV","IHI",
         "ITA","JETS","IYT","OIH","AMLP","XME","XHB","ITB","EUFN","EWW","GDX","GLD","TAN","ICLN","ARKK"}
 # Nov 20, 2026: the Robinhood connector truncates tool results at ~20 KB (about 100 daily bars), so the correlation
 # universe is limited to US-listed ETFs plus other reporters in the same industry group.
-_X = {"HPE":["HPQ","DELL","NTNX","QQQ"],"HPQ":["HPE","DELL","QQQ"],"DELL":["HPQ","HPE","NTNX","QQQ"],"NTNX":["HPE","DELL","WDAY","IGV","QQQ"],
-      "ZM":["WDAY","ADSK","NTNX","IGV","QQQ"],"WDAY":["ZM","ADSK","NTNX","IGV","QQQ"],"ADSK":["WDAY","ZM","NTNX","IGV","QQQ"],
-      "ADI":["SMTC","AMBA","SMH","QQQ"],"SMTC":["ADI","AMBA","SMH","QQQ"],"AMBA":["ADI","SMTC","SMH","QQQ"],
-      "ANF":["URBN","BURL","KSS","DKS","XLY"],"URBN":["ANF","BURL","KSS","DKS","XLY"],"BURL":["ANF","URBN","KSS","DLTR","XLY"],
-      "KSS":["BURL","ANF","URBN","DLTR","XLY"],"DKS":["ANF","URBN","BBY","XLY"],"BBY":["DKS","DLTR","KSS","XLY"],"DLTR":["BURL","KSS","BBY","XLP","XLY"],
-      "J":["DY","AMTM","XLI"],"DY":["J","XLI"],"AMTM":["J","XLI"],"SYM":["XLI","QQQ"],"DE":["XLI"],"A":["MDT","XLV"],"MDT":["A","XLV"],
-      "CENT":["SJM","XLP"],"SJM":["CENT","XLP"],"CLSK":["QQQ"]}
-PEERS = {s: sorted(set([p for p in PEERS.get(s, []) if p in ETFS or p in TICKERS]) | set(_X.get(s, [])) | {"SPY"} - {s}) for s in TICKERS}
 # US-ONLY RULE (owner decision, Oct 17, 2026): publish only US-domiciled companies. A company counts as US only if its
 # Robinhood company profile (get_equity_fundamentals -> headquarters_state) is a US state or DC. No profile = not
 # verified = excluded (never assumed). Applies to reporters AND to single-stock correlation peers; US-listed ETFs
@@ -98,7 +77,7 @@ FEATURED = []       # e.g. ["NFLX","TSLA"]; empty = the two largest reporters by
 
 # Cross-check notes (checked against a public calendar for missing names; only Robinhood data is published).
 CROSSCHECK_NOTES = [
- "Cross-checked against Nasdaq's public calendar for gaps only (published figures are Robinhood data). Nasdaq also listed non-US or small names (for example TCOM, BHP, DAC, DRVN, PD, GDRX, FLNC, CMP) that were not in Robinhood's high-market-cap calendar for this week, so they are not included. Thanksgiving week is light: Robinhood's high-market-cap calendar returned no reports for Thursday Nov 26 (US markets closed) or Friday Nov 27 (early 1:00 PM ET close).",
+ "Names come from Robinhood's high-market-cap earnings calendar for Nov 30 - Dec 4 (one day per call, none truncated), curated to notable US companies. Not selected: foreign issuers on that calendar (for example CHA, TCOM, NIO, BNS, BMO, RY, TD, CM, DSGX, VFS) and many smaller US names. A per-symbol Robinhood calendar query for other well-known names (LULU, CIEN, AVGO, GME, ZS, ADBE, CHWY and others) returned no report this week. Nasdaq's calendar was not consulted this week. Only Robinhood data is published.",
 ]
 
 def et(s):
