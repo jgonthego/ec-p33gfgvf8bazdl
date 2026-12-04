@@ -1,0 +1,3675 @@
+{
+  "week_of": "2026-12-07",
+  "retrieved": "Dec 4, 2026, 6:25 PM ET",
+  "source": "Robinhood market data",
+  "method": "Expected move = (ATM call mid + ATM put mid) for the first expiration on or after the report date (strictly after it for after-close or unconfirmed-time reports, since a same-day expiry settles before the release), divided by the stock's last regular-session trade price. Mid = (bid+ask)/2.",
+  "selection": "Notable, widely held, or high-volume US-domiciled companies reporting this week, curated by hand (US = headquartered in a US state per Robinhood's company profile; foreign issuers and ADRs are excluded).",
+  "rows": [
+    {
+      "symbol": "TOL",
+      "name": "Toll Brothers",
+      "report_date": "2026-12-07",
+      "timing": "After close",
+      "price": 145.56,
+      "price_ts": "2026-12-04 03:59 PM ET",
+      "expiration": "2026-12-18",
+      "strike": 145.0,
+      "call_bid": 4.8,
+      "call_ask": 6.2,
+      "put_bid": 4.1,
+      "put_ask": 5.7,
+      "call_mid": 5.5,
+      "put_mid": 4.9,
+      "move_usd": 10.4,
+      "move_pct": 7.14,
+      "quote_ts": "2026-12-04 03:59 PM ET",
+      "long_dated": true,
+      "note": "Nearest expiry 2026-12-18 is 11 days after report (no weekly listed); figure includes non-earnings time value.",
+      "fundamentals": {
+        "period": "FQ3 2026",
+        "period_end": "2026-07-31",
+        "revenue": 2658781000.0,
+        "gross_profit": 625219000.0,
+        "net_income": 280145000.0,
+        "net_margin": 10.54,
+        "eps": 2.97,
+        "eps_estimate": 2.92,
+        "eps_period": "Q3 2026",
+        "eps_report_date": "2026-08-18"
+      },
+      "profile": {
+        "market_cap": 13412918612.20395,
+        "sector": "Consumer Durables",
+        "industry": "Homebuilding"
+      },
+      "correlations": {
+        "n_returns": 40,
+        "start": "2026-10-08",
+        "end": "2026-12-03",
+        "base": "2026-10-07",
+        "stocks": [
+          {
+            "symbol": "THO",
+            "r": 0.89,
+            "etf": false
+          },
+          {
+            "symbol": "CNM",
+            "r": 0.79,
+            "etf": false
+          },
+          {
+            "symbol": "BRC",
+            "r": 0.57,
+            "etf": false
+          },
+          {
+            "symbol": "MTN",
+            "r": 0.57,
+            "etf": false
+          }
+        ],
+        "etfs": [
+          {
+            "symbol": "XHB",
+            "r": 0.93,
+            "etf": true
+          },
+          {
+            "symbol": "SPY",
+            "r": 0.25,
+            "etf": true
+          },
+          {
+            "symbol": "XLI",
+            "r": 0.23,
+            "etf": true
+          }
+        ],
+        "candidates": 9
+      },
+      "options_activity": {
+        "open_interest": 24148.0,
+        "volume": 1165.0,
+        "total": 25313.0
+      },
+      "anticipated_rank": 15,
+      "past_moves": {
+        "moves": [
+          {
+            "report_date": "2025-12-08",
+            "timing": "pm",
+            "quarter": "Q4 2025",
+            "base": "2025-12-08",
+            "after": "2025-12-09",
+            "move_pct": -2.36
+          },
+          {
+            "report_date": "2026-02-17",
+            "timing": "pm",
+            "quarter": "Q1 2026",
+            "base": "2026-02-17",
+            "after": "2026-02-18",
+            "move_pct": -2.34
+          },
+          {
+            "report_date": "2026-05-19",
+            "timing": "pm",
+            "quarter": "Q2 2026",
+            "base": "2026-05-19",
+            "after": "2026-05-20",
+            "move_pct": 9.8
+          },
+          {
+            "report_date": "2026-08-18",
+            "timing": "pm",
+            "quarter": "Q3 2026",
+            "base": "2026-08-18",
+            "after": "2026-08-19",
+            "move_pct": 4.0
+          }
+        ],
+        "avg_abs": 4.62,
+        "ratio": 1.55,
+        "label": "Options pricing a bigger move than usual",
+        "pre_change": {
+          "start": "2026-10-21",
+          "end": "2026-12-03",
+          "sessions": 30,
+          "change_pct": 6.6
+        }
+      }
+    },
+    {
+      "symbol": "ASO",
+      "name": "Academy Sports + Outdoors",
+      "report_date": "2026-12-08",
+      "timing": "Before open",
+      "price": 66.4,
+      "price_ts": "2026-12-04 03:59 PM ET",
+      "expiration": "2026-12-11",
+      "strike": 65.0,
+      "call_bid": 2.6,
+      "call_ask": 5.0,
+      "put_bid": 1.95,
+      "put_ask": 2.95,
+      "call_mid": 3.8,
+      "put_mid": 2.45,
+      "move_usd": 6.25,
+      "move_pct": 9.41,
+      "quote_ts": "2026-12-04 03:59 PM ET",
+      "long_dated": false,
+      "note": "",
+      "fundamentals": {
+        "period": null,
+        "period_end": null,
+        "revenue": null,
+        "gross_profit": null,
+        "net_income": null,
+        "net_margin": null,
+        "eps": 2.31,
+        "eps_estimate": 2.08,
+        "eps_period": "Q2 2026",
+        "eps_report_date": "2026-09-09"
+      },
+      "profile": {
+        "market_cap": 4088838960.0,
+        "sector": "Retail Trade",
+        "industry": "Specialty Stores"
+      },
+      "correlations": {
+        "n_returns": 40,
+        "start": "2026-10-08",
+        "end": "2026-12-03",
+        "base": "2026-10-07",
+        "stocks": [
+          {
+            "symbol": "GIII",
+            "r": 0.78,
+            "etf": false
+          },
+          {
+            "symbol": "AZO",
+            "r": 0.7,
+            "etf": false
+          },
+          {
+            "symbol": "CPB",
+            "r": 0.65,
+            "etf": false
+          },
+          {
+            "symbol": "OLLI",
+            "r": 0.59,
+            "etf": false
+          }
+        ],
+        "etfs": [
+          {
+            "symbol": "XLP",
+            "r": 0.63,
+            "etf": true
+          },
+          {
+            "symbol": "XLY",
+            "r": 0.51,
+            "etf": true
+          },
+          {
+            "symbol": "SPY",
+            "r": 0.12,
+            "etf": true
+          }
+        ],
+        "candidates": 13
+      },
+      "options_activity": {
+        "open_interest": 17266.0,
+        "volume": 2870.0,
+        "total": 20136.0
+      },
+      "anticipated_rank": 16,
+      "past_moves": {
+        "moves": [
+          {
+            "report_date": "2025-12-09",
+            "timing": "am",
+            "quarter": "Q3 2025",
+            "base": "2025-12-08",
+            "after": "2025-12-09",
+            "move_pct": 8.64
+          },
+          {
+            "report_date": "2026-03-17",
+            "timing": "am",
+            "quarter": "Q4 2025",
+            "base": "2026-03-16",
+            "after": "2026-03-17",
+            "move_pct": -11.7
+          },
+          {
+            "report_date": "2026-06-09",
+            "timing": "am",
+            "quarter": "Q1 2026",
+            "base": "2026-06-08",
+            "after": "2026-06-09",
+            "move_pct": -2.52
+          },
+          {
+            "report_date": "2026-09-09",
+            "timing": "am",
+            "quarter": "Q2 2026",
+            "base": "2026-09-08",
+            "after": "2026-09-09",
+            "move_pct": 14.4
+          }
+        ],
+        "avg_abs": 9.31,
+        "ratio": 1.01,
+        "label": "Options pricing a move in line with recent reports",
+        "pre_change": {
+          "start": "2026-10-21",
+          "end": "2026-12-03",
+          "sessions": 30,
+          "change_pct": 10.81
+        }
+      }
+    },
+    {
+      "symbol": "AZO",
+      "name": "AutoZone",
+      "report_date": "2026-12-08",
+      "timing": "Before open",
+      "price": 3144.1,
+      "price_ts": "2026-12-04 03:59 PM ET",
+      "expiration": "2026-12-18",
+      "strike": 3150.0,
+      "call_bid": 92.3,
+      "call_ask": 113.7,
+      "put_bid": 86.4,
+      "put_ask": 107.6,
+      "call_mid": 103.0,
+      "put_mid": 97.0,
+      "move_usd": 200.0,
+      "move_pct": 6.36,
+      "quote_ts": "2026-12-04 03:59 PM ET",
+      "long_dated": true,
+      "note": "Nearest expiry 2026-12-18 is 10 days after report (no weekly listed); figure includes non-earnings time value.",
+      "fundamentals": {
+        "period": "FQ4 2026",
+        "period_end": "2026-08-29",
+        "revenue": 6594877000.0,
+        "gross_profit": 3517729000.0,
+        "net_income": 931603000.0,
+        "net_margin": 14.13,
+        "eps": 56.05,
+        "eps_estimate": 54.1,
+        "eps_period": "Q4 2026",
+        "eps_report_date": "2026-09-22"
+      },
+      "profile": {
+        "market_cap": 50602218384.72124,
+        "sector": "Retail Trade",
+        "industry": "Specialty Stores"
+      },
+      "correlations": {
+        "n_returns": 40,
+        "start": "2026-10-08",
+        "end": "2026-12-03",
+        "base": "2026-10-07",
+        "stocks": [
+          {
+            "symbol": "ASO",
+            "r": 0.7,
+            "etf": false
+          },
+          {
+            "symbol": "CPB",
+            "r": 0.66,
+            "etf": false
+          },
+          {
+            "symbol": "GIII",
+            "r": 0.61,
+            "etf": false
+          },
+          {
+            "symbol": "CHWY",
+            "r": 0.53,
+            "etf": false
+          }
+        ],
+        "etfs": [
+          {
+            "symbol": "XLP",
+            "r": 0.68,
+            "etf": true
+          },
+          {
+            "symbol": "XLY",
+            "r": 0.37,
+            "etf": true
+          },
+          {
+            "symbol": "SPY",
+            "r": 0.06,
+            "etf": true
+          }
+        ],
+        "candidates": 13
+      },
+      "options_activity": {
+        "open_interest": 13293.0,
+        "volume": 940.0,
+        "total": 14233.0
+      },
+      "anticipated_rank": 18,
+      "past_moves": {
+        "moves": [
+          {
+            "report_date": "2025-12-09",
+            "timing": "am",
+            "quarter": "Q1 2026",
+            "base": "2025-12-08",
+            "after": "2025-12-09",
+            "move_pct": -7.17
+          },
+          {
+            "report_date": "2026-03-03",
+            "timing": "am",
+            "quarter": "Q2 2026",
+            "base": "2026-03-02",
+            "after": "2026-03-03",
+            "move_pct": -6.32
+          },
+          {
+            "report_date": "2026-05-26",
+            "timing": "am",
+            "quarter": "Q3 2026",
+            "base": "2026-05-22",
+            "after": "2026-05-26",
+            "move_pct": -8.99
+          },
+          {
+            "report_date": "2026-09-22",
+            "timing": "am",
+            "quarter": "Q4 2026",
+            "base": "2026-09-21",
+            "after": "2026-09-22",
+            "move_pct": 3.26
+          }
+        ],
+        "avg_abs": 6.44,
+        "ratio": 0.99,
+        "label": "Options pricing a move in line with recent reports",
+        "pre_change": {
+          "start": "2026-10-21",
+          "end": "2026-12-03",
+          "sessions": 30,
+          "change_pct": -0.0
+        }
+      }
+    },
+    {
+      "symbol": "BRC",
+      "name": "Brady Corp.",
+      "report_date": "2026-12-08",
+      "timing": "Before open",
+      "price": 76.69,
+      "price_ts": "2026-12-04 03:59 PM ET",
+      "expiration": "2026-12-18",
+      "strike": 75.0,
+      "call_bid": 1.0,
+      "call_ask": 5.4,
+      "put_bid": 0.15,
+      "put_ask": 4.0,
+      "call_mid": 3.2,
+      "put_mid": 2.075,
+      "move_usd": 5.28,
+      "move_pct": 6.88,
+      "quote_ts": "2026-12-04 03:59 PM ET",
+      "long_dated": true,
+      "note": "Nearest expiry 2026-12-18 is 10 days after report (no weekly listed); figure includes non-earnings time value.",
+      "fundamentals": {
+        "period": null,
+        "period_end": null,
+        "revenue": null,
+        "gross_profit": null,
+        "net_income": null,
+        "net_margin": null,
+        "eps": 1.48,
+        "eps_estimate": 1.47,
+        "eps_period": "Q4 2026",
+        "eps_report_date": "2026-09-03"
+      },
+      "profile": {
+        "market_cap": 3596701795.32,
+        "sector": "Producer Manufacturing",
+        "industry": "Miscellaneous Manufacturing"
+      },
+      "correlations": {
+        "n_returns": 40,
+        "start": "2026-10-08",
+        "end": "2026-12-03",
+        "base": "2026-10-07",
+        "stocks": [
+          {
+            "symbol": "TOL",
+            "r": 0.57,
+            "etf": false
+          },
+          {
+            "symbol": "SUNB",
+            "r": 0.5,
+            "etf": false
+          },
+          {
+            "symbol": "CNM",
+            "r": 0.48,
+            "etf": false
+          },
+          {
+            "symbol": "THO",
+            "r": 0.47,
+            "etf": false
+          }
+        ],
+        "etfs": [
+          {
+            "symbol": "XHB",
+            "r": 0.68,
+            "etf": true
+          },
+          {
+            "symbol": "SPY",
+            "r": 0.59,
+            "etf": true
+          },
+          {
+            "symbol": "XLI",
+            "r": 0.58,
+            "etf": true
+          }
+        ],
+        "candidates": 9
+      },
+      "options_activity": {
+        "open_interest": 36.0,
+        "volume": 1.0,
+        "total": 37.0
+      },
+      "anticipated_rank": 27,
+      "past_moves": {
+        "moves": [
+          {
+            "report_date": "2025-11-17",
+            "timing": "am",
+            "quarter": "Q1 2026",
+            "base": "2025-11-14",
+            "after": "2025-11-17",
+            "move_pct": -2.36
+          },
+          {
+            "report_date": "2026-02-19",
+            "timing": "am",
+            "quarter": "Q2 2026",
+            "base": "2026-02-18",
+            "after": "2026-02-19",
+            "move_pct": -2.18
+          },
+          {
+            "report_date": "2026-05-18",
+            "timing": "am",
+            "quarter": "Q3 2026",
+            "base": "2026-05-15",
+            "after": "2026-05-18",
+            "move_pct": 18.98
+          },
+          {
+            "report_date": "2026-09-03",
+            "timing": "am",
+            "quarter": "Q4 2026",
+            "base": "2026-09-02",
+            "after": "2026-09-03",
+            "move_pct": 0.18
+          }
+        ],
+        "avg_abs": 5.92,
+        "ratio": 1.16,
+        "label": "Options pricing a bigger move than usual",
+        "pre_change": {
+          "start": "2026-10-21",
+          "end": "2026-12-03",
+          "sessions": 30,
+          "change_pct": -9.0
+        }
+      }
+    },
+    {
+      "symbol": "CNM",
+      "name": "Core & Main",
+      "report_date": "2026-12-08",
+      "timing": "Before open",
+      "price": 40.26,
+      "price_ts": "2026-12-04 03:59 PM ET",
+      "expiration": "2026-12-18",
+      "strike": 40.0,
+      "call_bid": 1.8,
+      "call_ask": 3.2,
+      "put_bid": 1.0,
+      "put_ask": 2.35,
+      "call_mid": 2.5,
+      "put_mid": 1.675,
+      "move_usd": 4.17,
+      "move_pct": 10.37,
+      "quote_ts": "2026-12-04 03:59 PM ET",
+      "long_dated": true,
+      "note": "Nearest expiry 2026-12-18 is 10 days after report (no weekly listed); figure includes non-earnings time value.",
+      "fundamentals": {
+        "period": null,
+        "period_end": null,
+        "revenue": null,
+        "gross_profit": null,
+        "net_income": null,
+        "net_margin": null,
+        "eps": 0.94,
+        "eps_estimate": 0.81,
+        "eps_period": "Q2 2026",
+        "eps_report_date": "2026-09-09"
+      },
+      "profile": {
+        "market_cap": 7669290589.673119,
+        "sector": "Distribution Services",
+        "industry": "Wholesale Distributors"
+      },
+      "correlations": {
+        "n_returns": 40,
+        "start": "2026-10-08",
+        "end": "2026-12-03",
+        "base": "2026-10-07",
+        "stocks": [
+          {
+            "symbol": "TOL",
+            "r": 0.79,
+            "etf": false
+          },
+          {
+            "symbol": "THO",
+            "r": 0.72,
+            "etf": false
+          },
+          {
+            "symbol": "MTN",
+            "r": 0.5,
+            "etf": false
+          },
+          {
+            "symbol": "BRC",
+            "r": 0.48,
+            "etf": false
+          }
+        ],
+        "etfs": [
+          {
+            "symbol": "XHB",
+            "r": 0.79,
+            "etf": true
+          },
+          {
+            "symbol": "SPY",
+            "r": 0.42,
+            "etf": true
+          },
+          {
+            "symbol": "XLI",
+            "r": 0.34,
+            "etf": true
+          }
+        ],
+        "candidates": 9
+      },
+      "options_activity": {
+        "open_interest": 7400.0,
+        "volume": 906.0,
+        "total": 8306.0
+      },
+      "anticipated_rank": 19,
+      "past_moves": {
+        "moves": [
+          {
+            "report_date": "2025-12-09",
+            "timing": "am",
+            "quarter": "Q3 2025",
+            "base": "2025-12-08",
+            "after": "2025-12-09",
+            "move_pct": 2.06
+          },
+          {
+            "report_date": "2026-03-24",
+            "timing": "am",
+            "quarter": "Q4 2025",
+            "base": "2026-03-23",
+            "after": "2026-03-24",
+            "move_pct": 4.48
+          },
+          {
+            "report_date": "2026-06-10",
+            "timing": "am",
+            "quarter": "Q1 2026",
+            "base": "2026-06-09",
+            "after": "2026-06-10",
+            "move_pct": -6.1
+          },
+          {
+            "report_date": "2026-09-09",
+            "timing": "am",
+            "quarter": "Q2 2026",
+            "base": "2026-09-08",
+            "after": "2026-09-09",
+            "move_pct": -5.58
+          }
+        ],
+        "avg_abs": 4.55,
+        "ratio": 2.28,
+        "label": "Options pricing a bigger move than usual",
+        "pre_change": {
+          "start": "2026-10-21",
+          "end": "2026-12-03",
+          "sessions": 30,
+          "change_pct": -0.46
+        }
+      }
+    },
+    {
+      "symbol": "GIII",
+      "name": "G-III Apparel Group",
+      "report_date": "2026-12-08",
+      "timing": "Before open",
+      "price": 30.02,
+      "price_ts": "2026-12-04 03:59 PM ET",
+      "expiration": "2026-12-18",
+      "strike": 30.0,
+      "call_bid": 0.95,
+      "call_ask": 2.5,
+      "put_bid": 1.0,
+      "put_ask": 2.6,
+      "call_mid": 1.725,
+      "put_mid": 1.8,
+      "move_usd": 3.53,
+      "move_pct": 11.74,
+      "quote_ts": "2026-12-04 03:59 PM ET",
+      "long_dated": true,
+      "note": "Nearest expiry 2026-12-18 is 10 days after report (no weekly listed); figure includes non-earnings time value.",
+      "fundamentals": {
+        "period": null,
+        "period_end": null,
+        "revenue": null,
+        "gross_profit": null,
+        "net_income": null,
+        "net_margin": null,
+        "eps": 0.26,
+        "eps_estimate": 0.24,
+        "eps_period": "Q2 2027",
+        "eps_report_date": "2026-09-02"
+      },
+      "profile": {
+        "market_cap": 1287152725.284423,
+        "sector": "Consumer Non-Durables",
+        "industry": "Apparel/Footwear"
+      },
+      "correlations": {
+        "n_returns": 40,
+        "start": "2026-10-08",
+        "end": "2026-12-03",
+        "base": "2026-10-07",
+        "stocks": [
+          {
+            "symbol": "ASO",
+            "r": 0.78,
+            "etf": false
+          },
+          {
+            "symbol": "RH",
+            "r": 0.62,
+            "etf": false
+          },
+          {
+            "symbol": "AZO",
+            "r": 0.61,
+            "etf": false
+          },
+          {
+            "symbol": "CHWY",
+            "r": 0.58,
+            "etf": false
+          }
+        ],
+        "etfs": [
+          {
+            "symbol": "XLY",
+            "r": 0.69,
+            "etf": true
+          },
+          {
+            "symbol": "XLP",
+            "r": 0.58,
+            "etf": true
+          },
+          {
+            "symbol": "SPY",
+            "r": 0.37,
+            "etf": true
+          }
+        ],
+        "candidates": 13
+      },
+      "options_activity": {
+        "open_interest": 6604.0,
+        "volume": 118.0,
+        "total": 6722.0
+      },
+      "anticipated_rank": 22,
+      "past_moves": {
+        "moves": [
+          {
+            "report_date": "2025-12-09",
+            "timing": "am",
+            "quarter": "Q3 2026",
+            "base": "2025-12-08",
+            "after": "2025-12-09",
+            "move_pct": 3.88
+          },
+          {
+            "report_date": "2026-03-12",
+            "timing": "am",
+            "quarter": "Q4 2026",
+            "base": "2026-03-11",
+            "after": "2026-03-12",
+            "move_pct": -11.43
+          },
+          {
+            "report_date": "2026-06-05",
+            "timing": "am",
+            "quarter": "Q1 2027",
+            "base": "2026-06-04",
+            "after": "2026-06-05",
+            "move_pct": 5.21
+          },
+          {
+            "report_date": "2026-09-02",
+            "timing": "am",
+            "quarter": "Q2 2027",
+            "base": "2026-09-01",
+            "after": "2026-09-02",
+            "move_pct": -11.5
+          }
+        ],
+        "avg_abs": 8.0,
+        "ratio": 1.47,
+        "label": "Options pricing a bigger move than usual",
+        "pre_change": {
+          "start": "2026-10-21",
+          "end": "2026-12-03",
+          "sessions": 30,
+          "change_pct": 5.94
+        }
+      }
+    },
+    {
+      "symbol": "KFY",
+      "name": "Korn Ferry",
+      "report_date": "2026-12-08",
+      "timing": "Before open",
+      "price": 72.88,
+      "price_ts": "2026-12-04 03:59 PM ET",
+      "expiration": "2026-12-18",
+      "strike": 75.0,
+      "call_bid": 0.4,
+      "call_ask": 3.1,
+      "put_bid": 2.0,
+      "put_ask": 6.0,
+      "call_mid": 1.75,
+      "put_mid": 4.0,
+      "move_usd": 5.75,
+      "move_pct": 7.89,
+      "quote_ts": "2026-12-04 03:55 PM ET",
+      "long_dated": true,
+      "note": "Nearest expiry 2026-12-18 is 10 days after report (no weekly listed); figure includes non-earnings time value.",
+      "fundamentals": {
+        "period": null,
+        "period_end": null,
+        "revenue": null,
+        "gross_profit": null,
+        "net_income": null,
+        "net_margin": null,
+        "eps": 1.43,
+        "eps_estimate": 1.36,
+        "eps_period": "Q1 2027",
+        "eps_report_date": "2026-09-09"
+      },
+      "profile": {
+        "market_cap": 3976252632.0,
+        "sector": "Commercial Services",
+        "industry": "Personnel Services"
+      },
+      "correlations": {
+        "n_returns": 40,
+        "start": "2026-10-08",
+        "end": "2026-12-03",
+        "base": "2026-10-07",
+        "stocks": [
+          {
+            "symbol": "ADBE",
+            "r": 0.65,
+            "etf": false
+          },
+          {
+            "symbol": "WLY",
+            "r": 0.54,
+            "etf": false
+          },
+          {
+            "symbol": "NAVN",
+            "r": 0.24,
+            "etf": false
+          },
+          {
+            "symbol": "BRZE",
+            "r": 0.17,
+            "etf": false
+          }
+        ],
+        "etfs": [
+          {
+            "symbol": "IGV",
+            "r": 0.02,
+            "etf": true
+          },
+          {
+            "symbol": "SPY",
+            "r": -0.03,
+            "etf": true
+          },
+          {
+            "symbol": "QQQ",
+            "r": -0.18,
+            "etf": true
+          }
+        ],
+        "candidates": 9
+      },
+      "options_activity": {
+        "open_interest": 127.0,
+        "volume": 0.0,
+        "total": 127.0
+      },
+      "anticipated_rank": 26,
+      "past_moves": {
+        "moves": [
+          {
+            "report_date": "2025-12-09",
+            "timing": "am",
+            "quarter": "Q2 2026",
+            "base": "2025-12-08",
+            "after": "2025-12-09",
+            "move_pct": 4.0
+          },
+          {
+            "report_date": "2026-03-09",
+            "timing": "am",
+            "quarter": "Q3 2026",
+            "base": "2026-03-06",
+            "after": "2026-03-09",
+            "move_pct": -1.53
+          },
+          {
+            "report_date": "2026-06-23",
+            "timing": "am",
+            "quarter": "Q4 2026",
+            "base": "2026-06-22",
+            "after": "2026-06-23",
+            "move_pct": 5.83
+          },
+          {
+            "report_date": "2026-09-09",
+            "timing": "am",
+            "quarter": "Q1 2027",
+            "base": "2026-09-08",
+            "after": "2026-09-09",
+            "move_pct": -1.11
+          }
+        ],
+        "avg_abs": 3.12,
+        "ratio": 2.53,
+        "label": "Options pricing a bigger move than usual",
+        "pre_change": {
+          "start": "2026-10-21",
+          "end": "2026-12-03",
+          "sessions": 30,
+          "change_pct": -1.16
+        }
+      }
+    },
+    {
+      "symbol": "OLLI",
+      "name": "Ollie's Bargain Outlet",
+      "report_date": "2026-12-08",
+      "timing": "Before open",
+      "price": 93.84,
+      "price_ts": "2026-12-04 03:59 PM ET",
+      "expiration": "2026-12-18",
+      "strike": 95.0,
+      "call_bid": 2.9,
+      "call_ask": 6.3,
+      "put_bid": 3.5,
+      "put_ask": 7.4,
+      "call_mid": 4.6,
+      "put_mid": 5.45,
+      "move_usd": 10.05,
+      "move_pct": 10.71,
+      "quote_ts": "2026-12-04 03:59 PM ET",
+      "long_dated": true,
+      "note": "Nearest expiry 2026-12-18 is 10 days after report (no weekly listed); figure includes non-earnings time value.",
+      "fundamentals": {
+        "period": null,
+        "period_end": null,
+        "revenue": null,
+        "gross_profit": null,
+        "net_income": null,
+        "net_margin": null,
+        "eps": 1.42,
+        "eps_estimate": 1.16,
+        "eps_period": "Q2 2026",
+        "eps_report_date": "2026-09-02"
+      },
+      "profile": {
+        "market_cap": 5574321713.918324,
+        "sector": "Retail Trade",
+        "industry": "Department Stores"
+      },
+      "correlations": {
+        "n_returns": 40,
+        "start": "2026-10-08",
+        "end": "2026-12-03",
+        "base": "2026-10-07",
+        "stocks": [
+          {
+            "symbol": "ASO",
+            "r": 0.59,
+            "etf": false
+          },
+          {
+            "symbol": "GIII",
+            "r": 0.52,
+            "etf": false
+          },
+          {
+            "symbol": "CPB",
+            "r": 0.37,
+            "etf": false
+          },
+          {
+            "symbol": "CHWY",
+            "r": 0.32,
+            "etf": false
+          }
+        ],
+        "etfs": [
+          {
+            "symbol": "XLP",
+            "r": 0.46,
+            "etf": true
+          },
+          {
+            "symbol": "XLY",
+            "r": 0.39,
+            "etf": true
+          },
+          {
+            "symbol": "SPY",
+            "r": 0.19,
+            "etf": true
+          }
+        ],
+        "candidates": 13
+      },
+      "options_activity": {
+        "open_interest": 32088.0,
+        "volume": 1537.0,
+        "total": 33625.0
+      },
+      "anticipated_rank": 13,
+      "past_moves": {
+        "moves": [
+          {
+            "report_date": "2025-12-09",
+            "timing": "am",
+            "quarter": "Q3 2025",
+            "base": "2025-12-08",
+            "after": "2025-12-09",
+            "move_pct": -3.98
+          },
+          {
+            "report_date": "2026-03-12",
+            "timing": "am",
+            "quarter": "Q4 2025",
+            "base": "2026-03-11",
+            "after": "2026-03-12",
+            "move_pct": 1.45
+          },
+          {
+            "report_date": "2026-06-03",
+            "timing": "am",
+            "quarter": "Q1 2026",
+            "base": "2026-06-02",
+            "after": "2026-06-03",
+            "move_pct": 0.62
+          },
+          {
+            "report_date": "2026-09-02",
+            "timing": "am",
+            "quarter": "Q2 2026",
+            "base": "2026-09-01",
+            "after": "2026-09-02",
+            "move_pct": 2.12
+          }
+        ],
+        "avg_abs": 2.04,
+        "ratio": 5.25,
+        "label": "Options pricing a bigger move than usual",
+        "pre_change": {
+          "start": "2026-10-21",
+          "end": "2026-12-03",
+          "sessions": 30,
+          "change_pct": 1.56
+        }
+      }
+    },
+    {
+      "symbol": "SAIL",
+      "name": "SailPoint",
+      "report_date": "2026-12-08",
+      "timing": "Before open",
+      "price": 26.26,
+      "price_ts": "2026-12-04 03:59 PM ET",
+      "expiration": "2026-12-18",
+      "strike": 25.0,
+      "call_bid": 2.1,
+      "call_ask": 3.4,
+      "put_bid": 0.95,
+      "put_ask": 1.8,
+      "call_mid": 2.75,
+      "put_mid": 1.375,
+      "move_usd": 4.12,
+      "move_pct": 15.71,
+      "quote_ts": "2026-12-04 03:59 PM ET",
+      "long_dated": true,
+      "note": "Nearest expiry 2026-12-18 is 10 days after report (no weekly listed); figure includes non-earnings time value.",
+      "fundamentals": {
+        "period": "FQ2 2027",
+        "period_end": "2026-07-31",
+        "revenue": 308813000.0,
+        "gross_profit": 205385000.0,
+        "net_income": -50360000.0,
+        "net_margin": -16.31,
+        "eps": 0.09,
+        "eps_estimate": 0.08,
+        "eps_period": "Q2 2027",
+        "eps_report_date": "2026-09-09"
+      },
+      "profile": {
+        "market_cap": 14992138616.0,
+        "sector": "Technology Services",
+        "industry": "Packaged Software"
+      },
+      "correlations": {
+        "n_returns": 40,
+        "start": "2026-10-08",
+        "end": "2026-12-03",
+        "base": "2026-10-07",
+        "stocks": [
+          {
+            "symbol": "NAVN",
+            "r": 0.49,
+            "etf": false
+          },
+          {
+            "symbol": "SNPS",
+            "r": 0.33,
+            "etf": false
+          },
+          {
+            "symbol": "WLY",
+            "r": 0.11,
+            "etf": false
+          },
+          {
+            "symbol": "KFY",
+            "r": 0.09,
+            "etf": false
+          }
+        ],
+        "etfs": [
+          {
+            "symbol": "IGV",
+            "r": 0.66,
+            "etf": true
+          },
+          {
+            "symbol": "QQQ",
+            "r": 0.48,
+            "etf": true
+          },
+          {
+            "symbol": "SPY",
+            "r": 0.4,
+            "etf": true
+          }
+        ],
+        "candidates": 9
+      },
+      "options_activity": {
+        "open_interest": 37874.0,
+        "volume": 7058.0,
+        "total": 44932.0
+      },
+      "anticipated_rank": 12,
+      "past_moves": {
+        "moves": [
+          {
+            "report_date": "2025-12-09",
+            "timing": "am",
+            "quarter": "Q3 2026",
+            "base": "2025-12-08",
+            "after": "2025-12-09",
+            "move_pct": -1.88
+          },
+          {
+            "report_date": "2026-03-18",
+            "timing": "am",
+            "quarter": "Q4 2026",
+            "base": "2026-03-17",
+            "after": "2026-03-18",
+            "move_pct": -15.23
+          },
+          {
+            "report_date": "2026-06-09",
+            "timing": "am",
+            "quarter": "Q1 2027",
+            "base": "2026-06-08",
+            "after": "2026-06-09",
+            "move_pct": -11.48
+          },
+          {
+            "report_date": "2026-09-09",
+            "timing": "am",
+            "quarter": "Q2 2027",
+            "base": "2026-09-08",
+            "after": "2026-09-09",
+            "move_pct": -1.18
+          }
+        ],
+        "avg_abs": 7.44,
+        "ratio": 2.11,
+        "label": "Options pricing a bigger move than usual",
+        "pre_change": {
+          "start": "2026-10-21",
+          "end": "2026-12-03",
+          "sessions": 30,
+          "change_pct": 39.53
+        }
+      }
+    },
+    {
+      "symbol": "SUNB",
+      "name": "Sunbelt",
+      "report_date": "2026-12-08",
+      "timing": "Before open",
+      "price": 82.11,
+      "price_ts": "2026-12-04 03:59 PM ET",
+      "expiration": "2026-12-18",
+      "strike": 80.0,
+      "call_bid": 4.3,
+      "call_ask": 5.3,
+      "put_bid": 1.55,
+      "put_ask": 3.6,
+      "call_mid": 4.8,
+      "put_mid": 2.575,
+      "move_usd": 7.38,
+      "move_pct": 8.98,
+      "quote_ts": "2026-12-04 03:59 PM ET",
+      "long_dated": true,
+      "note": "Nearest expiry 2026-12-18 is 10 days after report (no weekly listed); figure includes non-earnings time value.",
+      "fundamentals": {
+        "period": null,
+        "period_end": null,
+        "revenue": null,
+        "gross_profit": null,
+        "net_income": null,
+        "net_margin": null,
+        "eps": 1.18,
+        "eps_estimate": 1.02,
+        "eps_period": "Q1 2027",
+        "eps_report_date": "2026-09-09"
+      },
+      "profile": {
+        "market_cap": 33645795939.0,
+        "sector": "Finance",
+        "industry": "Finance/Rental/Leasing"
+      },
+      "correlations": {
+        "n_returns": 40,
+        "start": "2026-10-08",
+        "end": "2026-12-03",
+        "base": "2026-10-07",
+        "stocks": [
+          {
+            "symbol": "UEC",
+            "r": 0.78,
+            "etf": false
+          },
+          {
+            "symbol": "BRC",
+            "r": 0.5,
+            "etf": false
+          },
+          {
+            "symbol": "CNM",
+            "r": 0.2,
+            "etf": false
+          },
+          {
+            "symbol": "TOL",
+            "r": 0.12,
+            "etf": false
+          }
+        ],
+        "etfs": [
+          {
+            "symbol": "XLI",
+            "r": 0.87,
+            "etf": true
+          },
+          {
+            "symbol": "SPY",
+            "r": 0.77,
+            "etf": true
+          },
+          {
+            "symbol": "XHB",
+            "r": 0.36,
+            "etf": true
+          }
+        ],
+        "candidates": 9
+      },
+      "options_activity": {
+        "open_interest": 6935.0,
+        "volume": 20.0,
+        "total": 6955.0
+      },
+      "anticipated_rank": 21,
+      "past_moves": {
+        "moves": [
+          {
+            "report_date": "2026-06-23",
+            "timing": "am",
+            "quarter": "Q4 2026",
+            "base": "2026-06-22",
+            "after": "2026-06-23",
+            "move_pct": -9.41
+          },
+          {
+            "report_date": "2026-09-09",
+            "timing": "am",
+            "quarter": "Q1 2027",
+            "base": "2026-09-08",
+            "after": "2026-09-09",
+            "move_pct": 5.91
+          }
+        ],
+        "avg_abs": 7.66,
+        "ratio": null,
+        "label": null,
+        "pre_change": {
+          "start": "2026-10-21",
+          "end": "2026-12-03",
+          "sessions": 30,
+          "change_pct": 7.82
+        }
+      }
+    },
+    {
+      "symbol": "THO",
+      "name": "Thor Industries",
+      "report_date": "2026-12-08",
+      "timing": "Before open",
+      "price": 74.35,
+      "price_ts": "2026-12-04 03:59 PM ET",
+      "expiration": "2026-12-18",
+      "strike": 75.0,
+      "call_bid": 2.45,
+      "call_ask": 4.9,
+      "put_bid": 2.55,
+      "put_ask": 6.1,
+      "call_mid": 3.675,
+      "put_mid": 4.325,
+      "move_usd": 8.0,
+      "move_pct": 10.76,
+      "quote_ts": "2026-12-04 03:59 PM ET",
+      "long_dated": true,
+      "note": "Nearest expiry 2026-12-18 is 10 days after report (no weekly listed); figure includes non-earnings time value.",
+      "fundamentals": {
+        "period": null,
+        "period_end": null,
+        "revenue": null,
+        "gross_profit": null,
+        "net_income": null,
+        "net_margin": null,
+        "eps": 0.78,
+        "eps_estimate": 0.93,
+        "eps_period": "Q4 2026",
+        "eps_report_date": "2026-09-22"
+      },
+      "profile": {
+        "market_cap": 3849709174.087391,
+        "sector": "Consumer Durables",
+        "industry": "Recreational Products"
+      },
+      "correlations": {
+        "n_returns": 40,
+        "start": "2026-10-08",
+        "end": "2026-12-03",
+        "base": "2026-10-07",
+        "stocks": [
+          {
+            "symbol": "TOL",
+            "r": 0.89,
+            "etf": false
+          },
+          {
+            "symbol": "CNM",
+            "r": 0.72,
+            "etf": false
+          },
+          {
+            "symbol": "MTN",
+            "r": 0.65,
+            "etf": false
+          },
+          {
+            "symbol": "BRC",
+            "r": 0.47,
+            "etf": false
+          }
+        ],
+        "etfs": [
+          {
+            "symbol": "XHB",
+            "r": 0.85,
+            "etf": true
+          },
+          {
+            "symbol": "SPY",
+            "r": 0.24,
+            "etf": true
+          },
+          {
+            "symbol": "XLI",
+            "r": 0.17,
+            "etf": true
+          }
+        ],
+        "candidates": 9
+      },
+      "options_activity": {
+        "open_interest": 6437.0,
+        "volume": 46.0,
+        "total": 6483.0
+      },
+      "anticipated_rank": 23,
+      "past_moves": {
+        "moves": [
+          {
+            "report_date": "2025-12-03",
+            "timing": "am",
+            "quarter": "Q1 2026",
+            "base": "2025-12-02",
+            "after": "2025-12-03",
+            "move_pct": -9.48
+          },
+          {
+            "report_date": "2026-03-03",
+            "timing": "am",
+            "quarter": "Q2 2026",
+            "base": "2026-03-02",
+            "after": "2026-03-03",
+            "move_pct": -5.56
+          },
+          {
+            "report_date": "2026-06-03",
+            "timing": "am",
+            "quarter": "Q3 2026",
+            "base": "2026-06-02",
+            "after": "2026-06-03",
+            "move_pct": 2.86
+          },
+          {
+            "report_date": "2026-09-22",
+            "timing": "am",
+            "quarter": "Q4 2026",
+            "base": "2026-09-21",
+            "after": "2026-09-22",
+            "move_pct": 5.52
+          }
+        ],
+        "avg_abs": 5.85,
+        "ratio": 1.84,
+        "label": "Options pricing a bigger move than usual",
+        "pre_change": {
+          "start": "2026-10-21",
+          "end": "2026-12-03",
+          "sessions": 30,
+          "change_pct": 9.53
+        }
+      }
+    },
+    {
+      "symbol": "UNFI",
+      "name": "United Natural Foods",
+      "report_date": "2026-12-08",
+      "timing": "Before open",
+      "price": 50.77,
+      "price_ts": "2026-12-04 03:59 PM ET",
+      "expiration": "2026-12-18",
+      "strike": 50.0,
+      "call_bid": 2.9,
+      "call_ask": 3.7,
+      "put_bid": 1.45,
+      "put_ask": 3.3,
+      "call_mid": 3.3,
+      "put_mid": 2.375,
+      "move_usd": 5.67,
+      "move_pct": 11.18,
+      "quote_ts": "2026-12-04 03:59 PM ET",
+      "long_dated": true,
+      "note": "Nearest expiry 2026-12-18 is 10 days after report (no weekly listed); figure includes non-earnings time value.",
+      "fundamentals": {
+        "period": null,
+        "period_end": null,
+        "revenue": null,
+        "gross_profit": null,
+        "net_income": null,
+        "net_margin": null,
+        "eps": 0.69,
+        "eps_estimate": 0.62,
+        "eps_period": "Q4 2026",
+        "eps_report_date": "2026-09-08"
+      },
+      "profile": {
+        "market_cap": 3048900964.0,
+        "sector": "Distribution Services",
+        "industry": "Food Distributors"
+      },
+      "correlations": {
+        "n_returns": 40,
+        "start": "2026-10-08",
+        "end": "2026-12-03",
+        "base": "2026-10-07",
+        "stocks": [
+          {
+            "symbol": "AZO",
+            "r": 0.49,
+            "etf": false
+          },
+          {
+            "symbol": "ASO",
+            "r": 0.47,
+            "etf": false
+          },
+          {
+            "symbol": "CHWY",
+            "r": 0.41,
+            "etf": false
+          },
+          {
+            "symbol": "COST",
+            "r": 0.41,
+            "etf": false
+          }
+        ],
+        "etfs": [
+          {
+            "symbol": "XLP",
+            "r": 0.51,
+            "etf": true
+          },
+          {
+            "symbol": "XLY",
+            "r": 0.34,
+            "etf": true
+          },
+          {
+            "symbol": "SPY",
+            "r": 0.21,
+            "etf": true
+          }
+        ],
+        "candidates": 13
+      },
+      "options_activity": {
+        "open_interest": 4919.0,
+        "volume": 44.0,
+        "total": 4963.0
+      },
+      "anticipated_rank": 24,
+      "past_moves": {
+        "moves": [
+          {
+            "report_date": "2025-12-02",
+            "timing": "am",
+            "quarter": "Q1 2026",
+            "base": "2025-12-01",
+            "after": "2025-12-02",
+            "move_pct": 4.63
+          },
+          {
+            "report_date": "2026-03-10",
+            "timing": "am",
+            "quarter": "Q2 2026",
+            "base": "2026-03-09",
+            "after": "2026-03-10",
+            "move_pct": -2.99
+          },
+          {
+            "report_date": "2026-06-09",
+            "timing": "am",
+            "quarter": "Q3 2026",
+            "base": "2026-06-08",
+            "after": "2026-06-09",
+            "move_pct": -10.28
+          },
+          {
+            "report_date": "2026-09-08",
+            "timing": "am",
+            "quarter": "Q4 2026",
+            "base": "2026-09-04",
+            "after": "2026-09-08",
+            "move_pct": 2.28
+          }
+        ],
+        "avg_abs": 5.04,
+        "ratio": 2.22,
+        "label": "Options pricing a bigger move than usual",
+        "pre_change": {
+          "start": "2026-10-21",
+          "end": "2026-12-03",
+          "sessions": 30,
+          "change_pct": 5.92
+        }
+      }
+    },
+    {
+      "symbol": "WLY",
+      "name": "John Wiley & Sons",
+      "report_date": "2026-12-08",
+      "timing": "Before open",
+      "price": 47.14,
+      "price_ts": "2026-12-04 03:59 PM ET",
+      "expiration": "2026-12-18",
+      "strike": 45.0,
+      "call_bid": 3.6,
+      "call_ask": 3.9,
+      "put_bid": 0.3,
+      "put_ask": 3.5,
+      "call_mid": 3.75,
+      "put_mid": 1.9,
+      "move_usd": 5.65,
+      "move_pct": 11.99,
+      "quote_ts": "2026-12-04 03:59 PM ET",
+      "long_dated": true,
+      "note": "Nearest expiry 2026-12-18 is 10 days after report (no weekly listed); figure includes non-earnings time value.",
+      "fundamentals": {
+        "period": null,
+        "period_end": null,
+        "revenue": null,
+        "gross_profit": null,
+        "net_income": null,
+        "net_margin": null,
+        "eps": 0.44,
+        "eps_estimate": 0.4,
+        "eps_period": "Q1 2027",
+        "eps_report_date": "2026-09-03"
+      },
+      "profile": {
+        "market_cap": 2389239988.8,
+        "sector": "Consumer Services",
+        "industry": "Publishing: Books/Magazines"
+      },
+      "correlations": {
+        "n_returns": 40,
+        "start": "2026-10-08",
+        "end": "2026-12-03",
+        "base": "2026-10-07",
+        "stocks": [
+          {
+            "symbol": "KFY",
+            "r": 0.54,
+            "etf": false
+          },
+          {
+            "symbol": "ADBE",
+            "r": 0.37,
+            "etf": false
+          },
+          {
+            "symbol": "NAVN",
+            "r": 0.35,
+            "etf": false
+          },
+          {
+            "symbol": "BRZE",
+            "r": 0.13,
+            "etf": false
+          }
+        ],
+        "etfs": [
+          {
+            "symbol": "SPY",
+            "r": 0.32,
+            "etf": true
+          },
+          {
+            "symbol": "IGV",
+            "r": 0.2,
+            "etf": true
+          },
+          {
+            "symbol": "QQQ",
+            "r": 0.16,
+            "etf": true
+          }
+        ],
+        "candidates": 9
+      },
+      "options_activity": {
+        "open_interest": 1123.0,
+        "volume": 4.0,
+        "total": 1127.0
+      },
+      "anticipated_rank": 25,
+      "past_moves": {
+        "moves": [
+          {
+            "report_date": "2025-12-04",
+            "timing": "am",
+            "quarter": "Q2 2026",
+            "base": "2025-12-03",
+            "after": "2025-12-04",
+            "move_pct": -8.63
+          },
+          {
+            "report_date": "2026-03-05",
+            "timing": "am",
+            "quarter": "Q3 2026",
+            "base": "2026-03-04",
+            "after": "2026-03-05",
+            "move_pct": 14.06
+          },
+          {
+            "report_date": "2026-06-16",
+            "timing": "am",
+            "quarter": "Q4 2026",
+            "base": "2026-06-15",
+            "after": "2026-06-16",
+            "move_pct": 4.06
+          },
+          {
+            "report_date": "2026-09-03",
+            "timing": "am",
+            "quarter": "Q1 2027",
+            "base": "2026-09-02",
+            "after": "2026-09-03",
+            "move_pct": -0.76
+          }
+        ],
+        "avg_abs": 6.88,
+        "ratio": 1.74,
+        "label": "Options pricing a bigger move than usual",
+        "pre_change": {
+          "start": "2026-10-21",
+          "end": "2026-12-03",
+          "sessions": 30,
+          "change_pct": -10.11
+        }
+      }
+    },
+    {
+      "symbol": "AVAV",
+      "name": "AeroVironment",
+      "report_date": "2026-12-08",
+      "timing": "After close",
+      "price": 104.07,
+      "price_ts": "2026-12-04 03:59 PM ET",
+      "expiration": "2026-12-11",
+      "strike": 105.0,
+      "call_bid": 4.4,
+      "call_ask": 10.0,
+      "put_bid": 7.7,
+      "put_ask": 10.0,
+      "call_mid": 7.2,
+      "put_mid": 8.85,
+      "move_usd": 16.05,
+      "move_pct": 15.42,
+      "quote_ts": "2026-12-04 03:59 PM ET",
+      "long_dated": false,
+      "note": "",
+      "fundamentals": {
+        "period": "FQ4 2026",
+        "period_end": "2026-04-30",
+        "revenue": 641616000.0,
+        "gross_profit": 202625000.0,
+        "net_income": 63174000.0,
+        "net_margin": 9.85,
+        "eps": 0.59,
+        "eps_estimate": 0.24,
+        "eps_period": "Q1 2027",
+        "eps_report_date": "2026-09-09"
+      },
+      "profile": {
+        "market_cap": 5288910701.061867,
+        "sector": "Electronic Technology",
+        "industry": "Aerospace & Defense"
+      },
+      "correlations": {
+        "n_returns": 40,
+        "start": "2026-10-08",
+        "end": "2026-12-03",
+        "base": "2026-10-07",
+        "stocks": [
+          {
+            "symbol": "PL",
+            "r": 0.88,
+            "etf": false
+          },
+          {
+            "symbol": "PLAB",
+            "r": 0.71,
+            "etf": false
+          },
+          {
+            "symbol": "CIEN",
+            "r": 0.66,
+            "etf": false
+          },
+          {
+            "symbol": "AVGO",
+            "r": 0.59,
+            "etf": false
+          }
+        ],
+        "etfs": [
+          {
+            "symbol": "SMH",
+            "r": 0.68,
+            "etf": true
+          },
+          {
+            "symbol": "QQQ",
+            "r": 0.65,
+            "etf": true
+          },
+          {
+            "symbol": "SPY",
+            "r": 0.62,
+            "etf": true
+          }
+        ],
+        "candidates": 7
+      },
+      "options_activity": {
+        "open_interest": 97019.0,
+        "volume": 8762.0,
+        "total": 105781.0
+      },
+      "anticipated_rank": 9,
+      "past_moves": {
+        "moves": [
+          {
+            "report_date": "2025-12-09",
+            "timing": "pm",
+            "quarter": "Q2 2026",
+            "base": "2025-12-09",
+            "after": "2025-12-10",
+            "move_pct": -12.85
+          },
+          {
+            "report_date": "2026-03-10",
+            "timing": "pm",
+            "quarter": "Q3 2026",
+            "base": "2026-03-10",
+            "after": "2026-03-11",
+            "move_pct": -6.25
+          },
+          {
+            "report_date": "2026-06-29",
+            "timing": "pm",
+            "quarter": "Q4 2026",
+            "base": "2026-06-29",
+            "after": "2026-06-30",
+            "move_pct": 18.76
+          },
+          {
+            "report_date": "2026-09-09",
+            "timing": "pm",
+            "quarter": "Q1 2027",
+            "base": "2026-09-09",
+            "after": "2026-09-10",
+            "move_pct": 4.45
+          }
+        ],
+        "avg_abs": 10.58,
+        "ratio": 1.46,
+        "label": "Options pricing a bigger move than usual",
+        "pre_change": {
+          "start": "2026-10-21",
+          "end": "2026-12-03",
+          "sessions": 30,
+          "change_pct": -7.53
+        }
+      }
+    },
+    {
+      "symbol": "CASY",
+      "name": "Casey's General Stores",
+      "report_date": "2026-12-08",
+      "timing": "After close",
+      "price": 722.52,
+      "price_ts": "2026-12-04 03:59 PM ET",
+      "expiration": "2026-12-18",
+      "strike": 720.0,
+      "call_bid": 32.4,
+      "call_ask": 40.0,
+      "put_bid": 27.3,
+      "put_ask": 34.9,
+      "call_mid": 36.2,
+      "put_mid": 31.1,
+      "move_usd": 67.3,
+      "move_pct": 9.31,
+      "quote_ts": "2026-12-04 03:59 PM ET",
+      "long_dated": true,
+      "note": "Nearest expiry 2026-12-18 is 10 days after report (no weekly listed); figure includes non-earnings time value.",
+      "fundamentals": {
+        "period": null,
+        "period_end": null,
+        "revenue": null,
+        "gross_profit": null,
+        "net_income": null,
+        "net_margin": null,
+        "eps": 7.37,
+        "eps_estimate": 6.77,
+        "eps_period": "Q1 2027",
+        "eps_report_date": "2026-09-08"
+      },
+      "profile": {
+        "market_cap": 26704483704.0,
+        "sector": "Retail Trade",
+        "industry": "Specialty Stores"
+      },
+      "correlations": {
+        "n_returns": 40,
+        "start": "2026-10-08",
+        "end": "2026-12-03",
+        "base": "2026-10-07",
+        "stocks": [
+          {
+            "symbol": "COST",
+            "r": 0.53,
+            "etf": false
+          },
+          {
+            "symbol": "AZO",
+            "r": 0.4,
+            "etf": false
+          },
+          {
+            "symbol": "UNFI",
+            "r": 0.36,
+            "etf": false
+          },
+          {
+            "symbol": "FIZZ",
+            "r": 0.35,
+            "etf": false
+          }
+        ],
+        "etfs": [
+          {
+            "symbol": "XLP",
+            "r": 0.47,
+            "etf": true
+          },
+          {
+            "symbol": "XLY",
+            "r": -0.01,
+            "etf": true
+          },
+          {
+            "symbol": "SPY",
+            "r": -0.09,
+            "etf": true
+          }
+        ],
+        "candidates": 13
+      },
+      "options_activity": {
+        "open_interest": 6852.0,
+        "volume": 577.0,
+        "total": 7429.0
+      },
+      "anticipated_rank": 20,
+      "past_moves": {
+        "moves": [
+          {
+            "report_date": "2025-12-09",
+            "timing": "pm",
+            "quarter": "Q2 2026",
+            "base": "2025-12-09",
+            "after": "2025-12-10",
+            "move_pct": -5.34
+          },
+          {
+            "report_date": "2026-03-09",
+            "timing": "pm",
+            "quarter": "Q3 2026",
+            "base": "2026-03-09",
+            "after": "2026-03-10",
+            "move_pct": 3.82
+          },
+          {
+            "report_date": "2026-06-09",
+            "timing": "pm",
+            "quarter": "Q4 2026",
+            "base": "2026-06-09",
+            "after": "2026-06-10",
+            "move_pct": 20.29
+          },
+          {
+            "report_date": "2026-09-08",
+            "timing": "pm",
+            "quarter": "Q1 2027",
+            "base": "2026-09-08",
+            "after": "2026-09-09",
+            "move_pct": -14.24
+          }
+        ],
+        "avg_abs": 10.92,
+        "ratio": 0.85,
+        "label": "Options pricing a smaller move than usual",
+        "pre_change": {
+          "start": "2026-10-21",
+          "end": "2026-12-03",
+          "sessions": 30,
+          "change_pct": 2.22
+        }
+      }
+    },
+    {
+      "symbol": "NAVN",
+      "name": "Navan",
+      "report_date": "2026-12-08",
+      "timing": "After close",
+      "price": 29.72,
+      "price_ts": "2026-12-04 03:59 PM ET",
+      "expiration": "2026-12-18",
+      "strike": 30.0,
+      "call_bid": 2.0,
+      "call_ask": 2.75,
+      "put_bid": 1.8,
+      "put_ask": 3.1,
+      "call_mid": 2.375,
+      "put_mid": 2.45,
+      "move_usd": 4.83,
+      "move_pct": 16.23,
+      "quote_ts": "2026-12-04 03:59 PM ET",
+      "long_dated": true,
+      "note": "Nearest expiry 2026-12-18 is 10 days after report (no weekly listed); figure includes non-earnings time value.",
+      "fundamentals": {
+        "period": "FQ2 2027",
+        "period_end": "2026-07-31",
+        "revenue": 232790000.0,
+        "gross_profit": 172469000.0,
+        "net_income": -29117000.0,
+        "net_margin": -12.51,
+        "eps": 0.05,
+        "eps_estimate": 0.01,
+        "eps_period": "Q2 2027",
+        "eps_report_date": "2026-09-09"
+      },
+      "profile": {
+        "market_cap": 7746086941.12,
+        "sector": "Technology Services",
+        "industry": "Packaged Software"
+      },
+      "correlations": {
+        "n_returns": 40,
+        "start": "2026-10-08",
+        "end": "2026-12-03",
+        "base": "2026-10-07",
+        "stocks": [
+          {
+            "symbol": "SAIL",
+            "r": 0.49,
+            "etf": false
+          },
+          {
+            "symbol": "SNPS",
+            "r": 0.4,
+            "etf": false
+          },
+          {
+            "symbol": "WLY",
+            "r": 0.35,
+            "etf": false
+          },
+          {
+            "symbol": "ADBE",
+            "r": 0.26,
+            "etf": false
+          }
+        ],
+        "etfs": [
+          {
+            "symbol": "SPY",
+            "r": 0.65,
+            "etf": true
+          },
+          {
+            "symbol": "IGV",
+            "r": 0.61,
+            "etf": true
+          },
+          {
+            "symbol": "QQQ",
+            "r": 0.59,
+            "etf": true
+          }
+        ],
+        "candidates": 9
+      },
+      "options_activity": {
+        "open_interest": 23208.0,
+        "volume": 6725.0,
+        "total": 29933.0
+      },
+      "anticipated_rank": 14,
+      "past_moves": {
+        "moves": [
+          {
+            "report_date": "2025-12-15",
+            "timing": "pm",
+            "quarter": "Q3 2026",
+            "base": "2025-12-15",
+            "after": "2025-12-16",
+            "move_pct": -11.86
+          },
+          {
+            "report_date": "2026-03-25",
+            "timing": "pm",
+            "quarter": "Q4 2026",
+            "base": "2026-03-25",
+            "after": "2026-03-26",
+            "move_pct": 43.28
+          },
+          {
+            "report_date": "2026-06-10",
+            "timing": "pm",
+            "quarter": "Q1 2027",
+            "base": "2026-06-10",
+            "after": "2026-06-11",
+            "move_pct": 8.43
+          },
+          {
+            "report_date": "2026-09-09",
+            "timing": "pm",
+            "quarter": "Q2 2027",
+            "base": "2026-09-09",
+            "after": "2026-09-10",
+            "move_pct": -21.75
+          }
+        ],
+        "avg_abs": 21.33,
+        "ratio": 0.76,
+        "label": "Options pricing a smaller move than usual",
+        "pre_change": {
+          "start": "2026-10-21",
+          "end": "2026-12-03",
+          "sessions": 30,
+          "change_pct": 13.37
+        }
+      }
+    },
+    {
+      "symbol": "SNPS",
+      "name": "Synopsys",
+      "report_date": "2026-12-08",
+      "timing": "After close",
+      "price": 406.35,
+      "price_ts": "2026-12-04 03:59 PM ET",
+      "expiration": "2026-12-11",
+      "strike": 405.0,
+      "call_bid": 18.3,
+      "call_ask": 24.3,
+      "put_bid": 16.8,
+      "put_ask": 24.0,
+      "call_mid": 21.3,
+      "put_mid": 20.4,
+      "move_usd": 41.7,
+      "move_pct": 10.26,
+      "quote_ts": "2026-12-04 03:59 PM ET",
+      "long_dated": false,
+      "note": "",
+      "fundamentals": {
+        "period": "FQ3 2026",
+        "period_end": "2026-07-31",
+        "revenue": 2476822000.0,
+        "gross_profit": 1797434000.0,
+        "net_income": 545800000.0,
+        "net_margin": 22.04,
+        "eps": 3.91,
+        "eps_estimate": 3.47,
+        "eps_period": "Q3 2026",
+        "eps_report_date": "2026-08-26"
+      },
+      "profile": {
+        "market_cap": 77871694950.0,
+        "sector": "Technology Services",
+        "industry": "Packaged Software"
+      },
+      "correlations": {
+        "n_returns": 40,
+        "start": "2026-10-08",
+        "end": "2026-12-03",
+        "base": "2026-10-07",
+        "stocks": [
+          {
+            "symbol": "NAVN",
+            "r": 0.4,
+            "etf": false
+          },
+          {
+            "symbol": "SAIL",
+            "r": 0.33,
+            "etf": false
+          },
+          {
+            "symbol": "BRZE",
+            "r": -0.05,
+            "etf": false
+          },
+          {
+            "symbol": "WLY",
+            "r": -0.08,
+            "etf": false
+          }
+        ],
+        "etfs": [
+          {
+            "symbol": "QQQ",
+            "r": 0.86,
+            "etf": true
+          },
+          {
+            "symbol": "SPY",
+            "r": 0.8,
+            "etf": true
+          },
+          {
+            "symbol": "IGV",
+            "r": 0.64,
+            "etf": true
+          }
+        ],
+        "candidates": 9
+      },
+      "options_activity": {
+        "open_interest": 74574.0,
+        "volume": 7209.0,
+        "total": 81783.0
+      },
+      "anticipated_rank": 11,
+      "past_moves": {
+        "moves": [
+          {
+            "report_date": "2025-12-10",
+            "timing": "pm",
+            "quarter": "Q4 2025",
+            "base": "2025-12-10",
+            "after": "2025-12-11",
+            "move_pct": 0.3
+          },
+          {
+            "report_date": "2026-02-25",
+            "timing": "pm",
+            "quarter": "Q1 2026",
+            "base": "2026-02-25",
+            "after": "2026-02-26",
+            "move_pct": -5.16
+          },
+          {
+            "report_date": "2026-05-27",
+            "timing": "pm",
+            "quarter": "Q2 2026",
+            "base": "2026-05-27",
+            "after": "2026-05-28",
+            "move_pct": -8.61
+          },
+          {
+            "report_date": "2026-08-26",
+            "timing": "pm",
+            "quarter": "Q3 2026",
+            "base": "2026-08-26",
+            "after": "2026-08-27",
+            "move_pct": 13.39
+          }
+        ],
+        "avg_abs": 6.87,
+        "ratio": 1.49,
+        "label": "Options pricing a bigger move than usual",
+        "pre_change": {
+          "start": "2026-10-21",
+          "end": "2026-12-03",
+          "sessions": 30,
+          "change_pct": -5.59
+        }
+      }
+    },
+    {
+      "symbol": "CHWY",
+      "name": "Chewy",
+      "report_date": "2026-12-09",
+      "timing": "Before open",
+      "price": 20.21,
+      "price_ts": "2026-12-04 03:59 PM ET",
+      "expiration": "2026-12-11",
+      "strike": 20.0,
+      "call_bid": 0.95,
+      "call_ask": 1.54,
+      "put_bid": 0.77,
+      "put_ask": 1.02,
+      "call_mid": 1.245,
+      "put_mid": 0.895,
+      "move_usd": 2.14,
+      "move_pct": 10.59,
+      "quote_ts": "2026-12-04 03:59 PM ET",
+      "long_dated": false,
+      "note": "",
+      "fundamentals": {
+        "period": "FQ2 2027",
+        "period_end": "2026-08-02",
+        "revenue": 3330200000.0,
+        "gross_profit": 1011200000.0,
+        "net_income": 80500000.0,
+        "net_margin": 2.42,
+        "eps": 0.36,
+        "eps_estimate": 0.36,
+        "eps_period": "Q2 2026",
+        "eps_report_date": "2026-09-09"
+      },
+      "profile": {
+        "market_cap": 8122949541.965243,
+        "sector": "Retail Trade",
+        "industry": "Internet Retail"
+      },
+      "correlations": {
+        "n_returns": 40,
+        "start": "2026-10-08",
+        "end": "2026-12-03",
+        "base": "2026-10-07",
+        "stocks": [
+          {
+            "symbol": "FIZZ",
+            "r": 0.59,
+            "etf": false
+          },
+          {
+            "symbol": "GIII",
+            "r": 0.58,
+            "etf": false
+          },
+          {
+            "symbol": "AZO",
+            "r": 0.53,
+            "etf": false
+          },
+          {
+            "symbol": "ASO",
+            "r": 0.5,
+            "etf": false
+          }
+        ],
+        "etfs": [
+          {
+            "symbol": "XLP",
+            "r": 0.67,
+            "etf": true
+          },
+          {
+            "symbol": "XLY",
+            "r": 0.4,
+            "etf": true
+          },
+          {
+            "symbol": "SPY",
+            "r": 0.23,
+            "etf": true
+          }
+        ],
+        "candidates": 13
+      },
+      "options_activity": {
+        "open_interest": 214108.0,
+        "volume": 10834.0,
+        "total": 224942.0
+      },
+      "anticipated_rank": 5,
+      "past_moves": {
+        "moves": [
+          {
+            "report_date": "2025-12-10",
+            "timing": "am",
+            "quarter": "Q3 2025",
+            "base": "2025-12-09",
+            "after": "2025-12-10",
+            "move_pct": 1.52
+          },
+          {
+            "report_date": "2026-03-25",
+            "timing": "am",
+            "quarter": "Q4 2025",
+            "base": "2026-03-24",
+            "after": "2026-03-25",
+            "move_pct": 13.3
+          },
+          {
+            "report_date": "2026-06-10",
+            "timing": "am",
+            "quarter": "Q1 2026",
+            "base": "2026-06-09",
+            "after": "2026-06-10",
+            "move_pct": -2.06
+          },
+          {
+            "report_date": "2026-09-09",
+            "timing": "am",
+            "quarter": "Q2 2026",
+            "base": "2026-09-08",
+            "after": "2026-09-09",
+            "move_pct": -10.83
+          }
+        ],
+        "avg_abs": 6.93,
+        "ratio": 1.53,
+        "label": "Options pricing a bigger move than usual",
+        "pre_change": {
+          "start": "2026-10-21",
+          "end": "2026-12-03",
+          "sessions": 30,
+          "change_pct": -4.22
+        }
+      }
+    },
+    {
+      "symbol": "CPB",
+      "name": "Campbell's",
+      "report_date": "2026-12-09",
+      "timing": "Before open",
+      "price": 23.38,
+      "price_ts": "2026-12-04 03:59 PM ET",
+      "expiration": "2026-12-11",
+      "strike": 22.5,
+      "call_bid": 0.7,
+      "call_ask": 1.4,
+      "put_bid": 0.05,
+      "put_ask": 0.35,
+      "call_mid": 1.05,
+      "put_mid": 0.2,
+      "move_usd": 1.25,
+      "move_pct": 5.35,
+      "quote_ts": "2026-12-04 03:59 PM ET",
+      "long_dated": false,
+      "note": "",
+      "fundamentals": {
+        "period": "FQ4 2026",
+        "period_end": "2026-08-02",
+        "revenue": 2137000000.0,
+        "gross_profit": null,
+        "net_income": -60000000.0,
+        "net_margin": -2.81,
+        "eps": 0.39,
+        "eps_estimate": 0.39,
+        "eps_period": "Q4 2026",
+        "eps_report_date": "2026-09-03"
+      },
+      "profile": {
+        "market_cap": 6972734300.0,
+        "sector": "Consumer Non-Durables",
+        "industry": "Food: Specialty/Candy"
+      },
+      "correlations": {
+        "n_returns": 40,
+        "start": "2026-10-08",
+        "end": "2026-12-03",
+        "base": "2026-10-07",
+        "stocks": [
+          {
+            "symbol": "AZO",
+            "r": 0.66,
+            "etf": false
+          },
+          {
+            "symbol": "ASO",
+            "r": 0.65,
+            "etf": false
+          },
+          {
+            "symbol": "FIZZ",
+            "r": 0.61,
+            "etf": false
+          },
+          {
+            "symbol": "GIII",
+            "r": 0.58,
+            "etf": false
+          }
+        ],
+        "etfs": [
+          {
+            "symbol": "XLP",
+            "r": 0.72,
+            "etf": true
+          },
+          {
+            "symbol": "XLY",
+            "r": 0.11,
+            "etf": true
+          },
+          {
+            "symbol": "SPY",
+            "r": -0.27,
+            "etf": true
+          }
+        ],
+        "candidates": 13
+      },
+      "options_activity": {
+        "open_interest": 159390.0,
+        "volume": 4219.0,
+        "total": 163609.0
+      },
+      "anticipated_rank": 7,
+      "past_moves": {
+        "moves": [
+          {
+            "report_date": "2025-12-09",
+            "timing": "am",
+            "quarter": "Q1 2026",
+            "base": "2025-12-08",
+            "after": "2025-12-09",
+            "move_pct": -5.23
+          },
+          {
+            "report_date": "2026-03-11",
+            "timing": "am",
+            "quarter": "Q2 2026",
+            "base": "2026-03-10",
+            "after": "2026-03-11",
+            "move_pct": -7.05
+          },
+          {
+            "report_date": "2026-06-08",
+            "timing": "am",
+            "quarter": "Q3 2026",
+            "base": "2026-06-05",
+            "after": "2026-06-08",
+            "move_pct": -0.88
+          },
+          {
+            "report_date": "2026-09-03",
+            "timing": "am",
+            "quarter": "Q4 2026",
+            "base": "2026-09-02",
+            "after": "2026-09-03",
+            "move_pct": -6.96
+          }
+        ],
+        "avg_abs": 5.03,
+        "ratio": 1.06,
+        "label": "Options pricing a move in line with recent reports",
+        "pre_change": {
+          "start": "2026-10-21",
+          "end": "2026-12-03",
+          "sessions": 30,
+          "change_pct": 20.76
+        }
+      }
+    },
+    {
+      "symbol": "ADBE",
+      "name": "Adobe",
+      "report_date": "2026-12-09",
+      "timing": "After close",
+      "price": 218.57,
+      "price_ts": "2026-12-04 03:59 PM ET",
+      "expiration": "2026-12-11",
+      "strike": 217.5,
+      "call_bid": 9.4,
+      "call_ask": 14.4,
+      "put_bid": 9.95,
+      "put_ask": 11.05,
+      "call_mid": 11.9,
+      "put_mid": 10.5,
+      "move_usd": 22.4,
+      "move_pct": 10.25,
+      "quote_ts": "2026-12-04 03:59 PM ET",
+      "long_dated": false,
+      "note": "",
+      "fundamentals": {
+        "period": "FQ3 2026",
+        "period_end": "2026-08-28",
+        "revenue": 6760000000.0,
+        "gross_profit": 5997000000.0,
+        "net_income": 1827000000.0,
+        "net_margin": 27.03,
+        "eps": 6.13,
+        "eps_estimate": 5.84,
+        "eps_period": "Q3 2026",
+        "eps_report_date": "2026-09-10"
+      },
+      "profile": {
+        "market_cap": 85067448264.82942,
+        "sector": "Technology Services",
+        "industry": "Packaged Software"
+      },
+      "correlations": {
+        "n_returns": 40,
+        "start": "2026-10-08",
+        "end": "2026-12-03",
+        "base": "2026-10-07",
+        "stocks": [
+          {
+            "symbol": "KFY",
+            "r": 0.65,
+            "etf": false
+          },
+          {
+            "symbol": "WLY",
+            "r": 0.37,
+            "etf": false
+          },
+          {
+            "symbol": "BRZE",
+            "r": 0.33,
+            "etf": false
+          },
+          {
+            "symbol": "NAVN",
+            "r": 0.26,
+            "etf": false
+          }
+        ],
+        "etfs": [
+          {
+            "symbol": "IGV",
+            "r": 0.16,
+            "etf": true
+          },
+          {
+            "symbol": "SPY",
+            "r": 0.11,
+            "etf": true
+          },
+          {
+            "symbol": "QQQ",
+            "r": -0.06,
+            "etf": true
+          }
+        ],
+        "candidates": 9
+      },
+      "options_activity": {
+        "open_interest": 619221.0,
+        "volume": 41214.0,
+        "total": 660435.0
+      },
+      "anticipated_rank": 2,
+      "past_moves": {
+        "moves": [
+          {
+            "report_date": "2025-12-10",
+            "timing": "pm",
+            "quarter": "Q4 2025",
+            "base": "2025-12-10",
+            "after": "2025-12-11",
+            "move_pct": 2.13
+          },
+          {
+            "report_date": "2026-03-12",
+            "timing": "pm",
+            "quarter": "Q1 2026",
+            "base": "2026-03-12",
+            "after": "2026-03-13",
+            "move_pct": -7.58
+          },
+          {
+            "report_date": "2026-06-11",
+            "timing": "pm",
+            "quarter": "Q2 2026",
+            "base": "2026-06-11",
+            "after": "2026-06-12",
+            "move_pct": -6.76
+          },
+          {
+            "report_date": "2026-09-10",
+            "timing": "pm",
+            "quarter": "Q3 2026",
+            "base": "2026-09-10",
+            "after": "2026-09-11",
+            "move_pct": 1.37
+          }
+        ],
+        "avg_abs": 4.46,
+        "ratio": 2.3,
+        "label": "Options pricing a bigger move than usual",
+        "pre_change": {
+          "start": "2026-10-21",
+          "end": "2026-12-03",
+          "sessions": 30,
+          "change_pct": -14.6
+        }
+      }
+    },
+    {
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "report_date": "2026-12-09",
+      "timing": "After close",
+      "price": 316.91,
+      "price_ts": "2026-12-04 03:59 PM ET",
+      "expiration": "2026-12-11",
+      "strike": 315.0,
+      "call_bid": 18.0,
+      "call_ask": 18.6,
+      "put_bid": 15.65,
+      "put_ask": 16.5,
+      "call_mid": 18.3,
+      "put_mid": 16.075,
+      "move_usd": 34.38,
+      "move_pct": 10.85,
+      "quote_ts": "2026-12-04 03:59 PM ET",
+      "long_dated": false,
+      "note": "",
+      "fundamentals": {
+        "period": "FQ3 2026",
+        "period_end": "2026-08-02",
+        "revenue": 29591000000.0,
+        "gross_profit": 20456000000.0,
+        "net_income": 13088000000.0,
+        "net_margin": 44.23,
+        "eps": 3.32,
+        "eps_estimate": 3.16,
+        "eps_period": "Q3 2026",
+        "eps_report_date": "2026-09-02"
+      },
+      "profile": {
+        "market_cap": 1512811083300.0,
+        "sector": "Electronic Technology",
+        "industry": "Semiconductors"
+      },
+      "correlations": {
+        "n_returns": 40,
+        "start": "2026-10-08",
+        "end": "2026-12-03",
+        "base": "2026-10-07",
+        "stocks": [
+          {
+            "symbol": "CIEN",
+            "r": 0.83,
+            "etf": false
+          },
+          {
+            "symbol": "PL",
+            "r": 0.73,
+            "etf": false
+          },
+          {
+            "symbol": "PLAB",
+            "r": 0.72,
+            "etf": false
+          },
+          {
+            "symbol": "AVAV",
+            "r": 0.59,
+            "etf": false
+          }
+        ],
+        "etfs": [
+          {
+            "symbol": "QQQ",
+            "r": 0.82,
+            "etf": true
+          },
+          {
+            "symbol": "SMH",
+            "r": 0.81,
+            "etf": true
+          },
+          {
+            "symbol": "SPY",
+            "r": 0.74,
+            "etf": true
+          }
+        ],
+        "candidates": 7
+      },
+      "options_activity": {
+        "open_interest": 2632584.0,
+        "volume": 354067.0,
+        "total": 2986651.0
+      },
+      "anticipated_rank": 1,
+      "past_moves": {
+        "moves": [
+          {
+            "report_date": "2025-12-11",
+            "timing": "pm",
+            "quarter": "Q4 2025",
+            "base": "2025-12-11",
+            "after": "2025-12-12",
+            "move_pct": -11.43
+          },
+          {
+            "report_date": "2026-03-04",
+            "timing": "pm",
+            "quarter": "Q1 2026",
+            "base": "2026-03-04",
+            "after": "2026-03-05",
+            "move_pct": 4.8
+          },
+          {
+            "report_date": "2026-06-03",
+            "timing": "pm",
+            "quarter": "Q2 2026",
+            "base": "2026-06-03",
+            "after": "2026-06-04",
+            "move_pct": -12.59
+          },
+          {
+            "report_date": "2026-09-02",
+            "timing": "pm",
+            "quarter": "Q3 2026",
+            "base": "2026-09-02",
+            "after": "2026-09-03",
+            "move_pct": -2.74
+          }
+        ],
+        "avg_abs": 7.89,
+        "ratio": 1.38,
+        "label": "Options pricing a bigger move than usual",
+        "pre_change": {
+          "start": "2026-10-21",
+          "end": "2026-12-03",
+          "sessions": 30,
+          "change_pct": 1.86
+        }
+      }
+    },
+    {
+      "symbol": "MTN",
+      "name": "Vail Resorts",
+      "report_date": "2026-12-09",
+      "timing": "After close",
+      "price": 134.27,
+      "price_ts": "2026-12-04 03:59 PM ET",
+      "expiration": "2026-12-18",
+      "strike": 135.0,
+      "call_bid": 5.0,
+      "call_ask": 6.8,
+      "put_bid": 5.1,
+      "put_ask": 6.9,
+      "call_mid": 5.9,
+      "put_mid": 6.0,
+      "move_usd": 11.9,
+      "move_pct": 8.86,
+      "quote_ts": "2026-12-04 03:59 PM ET",
+      "long_dated": true,
+      "note": "Nearest expiry 2026-12-18 is 9 days after report (no weekly listed); figure includes non-earnings time value.",
+      "fundamentals": {
+        "period": "FQ4 2026",
+        "period_end": "2026-07-31",
+        "revenue": 278068000.0,
+        "gross_profit": null,
+        "net_income": -190155000.0,
+        "net_margin": -68.38,
+        "eps": -5.34,
+        "eps_estimate": -5.31,
+        "eps_period": "Q4 2026",
+        "eps_report_date": "2026-09-28"
+      },
+      "profile": {
+        "market_cap": 4795802152.0,
+        "sector": "Consumer Services",
+        "industry": "Hotels/Resorts/Cruise lines"
+      },
+      "correlations": {
+        "n_returns": 40,
+        "start": "2026-10-08",
+        "end": "2026-12-03",
+        "base": "2026-10-07",
+        "stocks": [
+          {
+            "symbol": "THO",
+            "r": 0.65,
+            "etf": false
+          },
+          {
+            "symbol": "TOL",
+            "r": 0.57,
+            "etf": false
+          },
+          {
+            "symbol": "CNM",
+            "r": 0.5,
+            "etf": false
+          },
+          {
+            "symbol": "BRC",
+            "r": 0.36,
+            "etf": false
+          }
+        ],
+        "etfs": [
+          {
+            "symbol": "XHB",
+            "r": 0.61,
+            "etf": true
+          },
+          {
+            "symbol": "SPY",
+            "r": 0.15,
+            "etf": true
+          },
+          {
+            "symbol": "XLI",
+            "r": 0.06,
+            "etf": true
+          }
+        ],
+        "candidates": 9
+      },
+      "options_activity": {
+        "open_interest": 15314.0,
+        "volume": 2253.0,
+        "total": 17567.0
+      },
+      "anticipated_rank": 17,
+      "past_moves": {
+        "moves": [
+          {
+            "report_date": "2025-12-10",
+            "timing": "pm",
+            "quarter": "Q1 2026",
+            "base": "2025-12-10",
+            "after": "2025-12-11",
+            "move_pct": 9.32
+          },
+          {
+            "report_date": "2026-03-09",
+            "timing": "pm",
+            "quarter": "Q2 2026",
+            "base": "2026-03-09",
+            "after": "2026-03-10",
+            "move_pct": 0.93
+          },
+          {
+            "report_date": "2026-06-08",
+            "timing": "pm",
+            "quarter": "Q3 2026",
+            "base": "2026-06-08",
+            "after": "2026-06-09",
+            "move_pct": -4.34
+          },
+          {
+            "report_date": "2026-09-28",
+            "timing": "pm",
+            "quarter": "Q4 2026",
+            "base": "2026-09-28",
+            "after": "2026-09-29",
+            "move_pct": 2.32
+          }
+        ],
+        "avg_abs": 4.23,
+        "ratio": 2.09,
+        "label": "Options pricing a bigger move than usual",
+        "pre_change": {
+          "start": "2026-10-21",
+          "end": "2026-12-03",
+          "sessions": 30,
+          "change_pct": -7.49
+        }
+      }
+    },
+    {
+      "symbol": "CIEN",
+      "name": "Ciena",
+      "report_date": "2026-12-10",
+      "timing": "Before open",
+      "price": 277.94,
+      "price_ts": "2026-12-04 03:59 PM ET",
+      "expiration": "2026-12-11",
+      "strike": 280.0,
+      "call_bid": 18.3,
+      "call_ask": 21.4,
+      "put_bid": 14.6,
+      "put_ask": 27.0,
+      "call_mid": 19.85,
+      "put_mid": 20.8,
+      "move_usd": 40.65,
+      "move_pct": 14.63,
+      "quote_ts": "2026-12-04 03:59 PM ET",
+      "long_dated": false,
+      "note": "",
+      "fundamentals": {
+        "period": "FQ3 2026",
+        "period_end": "2026-08-01",
+        "revenue": 1671129000.0,
+        "gross_profit": 759265000.0,
+        "net_income": 266418000.0,
+        "net_margin": 15.94,
+        "eps": 2.11,
+        "eps_estimate": 1.67,
+        "eps_period": "Q3 2026",
+        "eps_report_date": "2026-09-03"
+      },
+      "profile": {
+        "market_cap": 39414393460.0,
+        "sector": "Electronic Technology",
+        "industry": "Telecommunications Equipment"
+      },
+      "correlations": {
+        "n_returns": 40,
+        "start": "2026-10-08",
+        "end": "2026-12-03",
+        "base": "2026-10-07",
+        "stocks": [
+          {
+            "symbol": "PL",
+            "r": 0.84,
+            "etf": false
+          },
+          {
+            "symbol": "AVGO",
+            "r": 0.83,
+            "etf": false
+          },
+          {
+            "symbol": "PLAB",
+            "r": 0.8,
+            "etf": false
+          },
+          {
+            "symbol": "AVAV",
+            "r": 0.66,
+            "etf": false
+          }
+        ],
+        "etfs": [
+          {
+            "symbol": "SMH",
+            "r": 0.89,
+            "etf": true
+          },
+          {
+            "symbol": "QQQ",
+            "r": 0.85,
+            "etf": true
+          },
+          {
+            "symbol": "SPY",
+            "r": 0.74,
+            "etf": true
+          }
+        ],
+        "candidates": 7
+      },
+      "options_activity": {
+        "open_interest": 134705.0,
+        "volume": 13313.0,
+        "total": 148018.0
+      },
+      "anticipated_rank": 8,
+      "past_moves": {
+        "moves": [
+          {
+            "report_date": "2025-12-11",
+            "timing": "am",
+            "quarter": "Q4 2025",
+            "base": "2025-12-10",
+            "after": "2025-12-11",
+            "move_pct": 9.25
+          },
+          {
+            "report_date": "2026-03-05",
+            "timing": "am",
+            "quarter": "Q1 2026",
+            "base": "2026-03-04",
+            "after": "2026-03-05",
+            "move_pct": -12.88
+          },
+          {
+            "report_date": "2026-06-04",
+            "timing": "am",
+            "quarter": "Q2 2026",
+            "base": "2026-06-03",
+            "after": "2026-06-04",
+            "move_pct": -13.66
+          },
+          {
+            "report_date": "2026-09-03",
+            "timing": "am",
+            "quarter": "Q3 2026",
+            "base": "2026-09-02",
+            "after": "2026-09-03",
+            "move_pct": -10.36
+          }
+        ],
+        "avg_abs": 11.54,
+        "ratio": 1.27,
+        "label": "Options pricing a bigger move than usual",
+        "pre_change": {
+          "start": "2026-10-21",
+          "end": "2026-12-03",
+          "sessions": 30,
+          "change_pct": -18.8
+        }
+      }
+    },
+    {
+      "symbol": "UEC",
+      "name": "Uranium Energy",
+      "report_date": "2026-12-10",
+      "timing": "Before open",
+      "price": 6.08,
+      "price_ts": "2026-12-04 03:59 PM ET",
+      "expiration": "2026-12-11",
+      "strike": 6.0,
+      "call_bid": 0.33,
+      "call_ask": 0.37,
+      "put_bid": 0.18,
+      "put_ask": 0.28,
+      "call_mid": 0.35,
+      "put_mid": 0.23,
+      "move_usd": 0.58,
+      "move_pct": 9.55,
+      "quote_ts": "2026-12-04 03:59 PM ET",
+      "long_dated": false,
+      "note": "",
+      "fundamentals": {
+        "period": null,
+        "period_end": null,
+        "revenue": null,
+        "gross_profit": null,
+        "net_income": null,
+        "net_margin": null,
+        "eps": -0.12,
+        "eps_estimate": -0.02,
+        "eps_period": "Q4 2026",
+        "eps_report_date": "2026-09-29"
+      },
+      "profile": {
+        "market_cap": 3010678875.0,
+        "sector": "Non-Energy Minerals",
+        "industry": "Other Metals/Minerals"
+      },
+      "correlations": {
+        "n_returns": 40,
+        "start": "2026-10-08",
+        "end": "2026-12-03",
+        "base": "2026-10-07",
+        "stocks": [
+          {
+            "symbol": "SUNB",
+            "r": 0.78,
+            "etf": false
+          },
+          {
+            "symbol": "BRC",
+            "r": 0.35,
+            "etf": false
+          },
+          {
+            "symbol": "CNM",
+            "r": 0.2,
+            "etf": false
+          },
+          {
+            "symbol": "TOL",
+            "r": 0.08,
+            "etf": false
+          }
+        ],
+        "etfs": [
+          {
+            "symbol": "XLI",
+            "r": 0.79,
+            "etf": true
+          },
+          {
+            "symbol": "SPY",
+            "r": 0.76,
+            "etf": true
+          },
+          {
+            "symbol": "XHB",
+            "r": 0.28,
+            "etf": true
+          }
+        ],
+        "candidates": 9
+      },
+      "options_activity": {
+        "open_interest": 217966.0,
+        "volume": 6696.0,
+        "total": 224662.0
+      },
+      "anticipated_rank": 6,
+      "past_moves": {
+        "moves": [
+          {
+            "report_date": "2025-12-10",
+            "timing": "am",
+            "quarter": "Q1 2026",
+            "base": "2025-12-09",
+            "after": "2025-12-10",
+            "move_pct": -7.45
+          },
+          {
+            "report_date": "2026-03-10",
+            "timing": "am",
+            "quarter": "Q2 2026",
+            "base": "2026-03-09",
+            "after": "2026-03-10",
+            "move_pct": 6.78
+          },
+          {
+            "report_date": "2026-06-09",
+            "timing": "am",
+            "quarter": "Q3 2026",
+            "base": "2026-06-08",
+            "after": "2026-06-09",
+            "move_pct": -15.54
+          },
+          {
+            "report_date": "2026-09-29",
+            "timing": "am",
+            "quarter": "Q4 2026",
+            "base": "2026-09-28",
+            "after": "2026-09-29",
+            "move_pct": 0.87
+          }
+        ],
+        "avg_abs": 7.66,
+        "ratio": 1.25,
+        "label": "Options pricing a bigger move than usual",
+        "pre_change": {
+          "start": "2026-10-21",
+          "end": "2026-12-03",
+          "sessions": 30,
+          "change_pct": -18.48
+        }
+      }
+    },
+    {
+      "symbol": "COST",
+      "name": "Costco",
+      "report_date": "2026-12-10",
+      "timing": "After close",
+      "price": 1105.14,
+      "price_ts": "2026-12-04 03:59 PM ET",
+      "expiration": "2026-12-11",
+      "strike": 1105.0,
+      "call_bid": 21.2,
+      "call_ask": 21.8,
+      "put_bid": 19.75,
+      "put_ask": 20.65,
+      "call_mid": 21.5,
+      "put_mid": 20.2,
+      "move_usd": 41.7,
+      "move_pct": 3.77,
+      "quote_ts": "2026-12-04 03:59 PM ET",
+      "long_dated": false,
+      "note": "",
+      "fundamentals": {
+        "period": "FQ4 2026",
+        "period_end": "2026-08-30",
+        "revenue": 95723000000.0,
+        "gross_profit": 12192000000.0,
+        "net_income": 2998000000.0,
+        "net_margin": 3.13,
+        "eps": 6.75,
+        "eps_estimate": 6.52,
+        "eps_period": "Q4 2026",
+        "eps_report_date": "2026-09-24"
+      },
+      "profile": {
+        "market_cap": 489719993186.5493,
+        "sector": "Retail Trade",
+        "industry": "Specialty Stores"
+      },
+      "correlations": {
+        "n_returns": 40,
+        "start": "2026-10-08",
+        "end": "2026-12-03",
+        "base": "2026-10-07",
+        "stocks": [
+          {
+            "symbol": "FIZZ",
+            "r": 0.55,
+            "etf": false
+          },
+          {
+            "symbol": "CASY",
+            "r": 0.53,
+            "etf": false
+          },
+          {
+            "symbol": "CHWY",
+            "r": 0.48,
+            "etf": false
+          },
+          {
+            "symbol": "AZO",
+            "r": 0.42,
+            "etf": false
+          }
+        ],
+        "etfs": [
+          {
+            "symbol": "XLP",
+            "r": 0.75,
+            "etf": true
+          },
+          {
+            "symbol": "XLY",
+            "r": 0.05,
+            "etf": true
+          },
+          {
+            "symbol": "SPY",
+            "r": -0.19,
+            "etf": true
+          }
+        ],
+        "candidates": 13
+      },
+      "options_activity": {
+        "open_interest": 377273.0,
+        "volume": 47680.0,
+        "total": 424953.0
+      },
+      "anticipated_rank": 3,
+      "past_moves": {
+        "moves": [
+          {
+            "report_date": "2025-12-11",
+            "timing": "pm",
+            "quarter": "Q1 2026",
+            "base": "2025-12-11",
+            "after": "2025-12-12",
+            "move_pct": -0.0
+          },
+          {
+            "report_date": "2026-03-05",
+            "timing": "pm",
+            "quarter": "Q2 2026",
+            "base": "2026-03-05",
+            "after": "2026-03-06",
+            "move_pct": 1.58
+          },
+          {
+            "report_date": "2026-05-28",
+            "timing": "pm",
+            "quarter": "Q3 2026",
+            "base": "2026-05-28",
+            "after": "2026-05-29",
+            "move_pct": -3.91
+          },
+          {
+            "report_date": "2026-09-24",
+            "timing": "pm",
+            "quarter": "Q4 2026",
+            "base": "2026-09-24",
+            "after": "2026-09-25",
+            "move_pct": 2.93
+          }
+        ],
+        "avg_abs": 2.1,
+        "ratio": 1.8,
+        "label": "Options pricing a bigger move than usual",
+        "pre_change": {
+          "start": "2026-10-21",
+          "end": "2026-12-03",
+          "sessions": 30,
+          "change_pct": 9.71
+        }
+      }
+    },
+    {
+      "symbol": "PL",
+      "name": "Planet Labs",
+      "report_date": "2026-12-10",
+      "timing": "After close",
+      "price": 11.3,
+      "price_ts": "2026-12-04 03:59 PM ET",
+      "expiration": "2026-12-11",
+      "strike": 11.0,
+      "call_bid": 1.05,
+      "call_ask": 1.6,
+      "put_bid": 0.55,
+      "put_ask": 1.15,
+      "call_mid": 1.325,
+      "put_mid": 0.85,
+      "move_usd": 2.18,
+      "move_pct": 19.25,
+      "quote_ts": "2026-12-04 03:59 PM ET",
+      "long_dated": false,
+      "note": "",
+      "fundamentals": {
+        "period": "FQ2 2027",
+        "period_end": "2026-07-31",
+        "revenue": 116052000.0,
+        "gross_profit": 65632000.0,
+        "net_income": -9353000.0,
+        "net_margin": -8.06,
+        "eps": 0.02,
+        "eps_estimate": -0.05,
+        "eps_period": "Q2 2027",
+        "eps_report_date": "2026-09-03"
+      },
+      "profile": {
+        "market_cap": 4111482153.420835,
+        "sector": "Technology Services",
+        "industry": "Packaged Software"
+      },
+      "correlations": {
+        "n_returns": 40,
+        "start": "2026-10-08",
+        "end": "2026-12-03",
+        "base": "2026-10-07",
+        "stocks": [
+          {
+            "symbol": "AVAV",
+            "r": 0.88,
+            "etf": false
+          },
+          {
+            "symbol": "CIEN",
+            "r": 0.84,
+            "etf": false
+          },
+          {
+            "symbol": "PLAB",
+            "r": 0.8,
+            "etf": false
+          },
+          {
+            "symbol": "AVGO",
+            "r": 0.73,
+            "etf": false
+          }
+        ],
+        "etfs": [
+          {
+            "symbol": "SMH",
+            "r": 0.79,
+            "etf": true
+          },
+          {
+            "symbol": "QQQ",
+            "r": 0.78,
+            "etf": true
+          },
+          {
+            "symbol": "SPY",
+            "r": 0.71,
+            "etf": true
+          }
+        ],
+        "candidates": 7
+      },
+      "options_activity": {
+        "open_interest": 223713.0,
+        "volume": 11886.0,
+        "total": 235599.0
+      },
+      "anticipated_rank": 4,
+      "past_moves": {
+        "moves": [
+          {
+            "report_date": "2025-12-10",
+            "timing": "pm",
+            "quarter": "Q3 2026",
+            "base": "2025-12-10",
+            "after": "2025-12-11",
+            "move_pct": 35.01
+          },
+          {
+            "report_date": "2026-03-19",
+            "timing": "pm",
+            "quarter": "Q4 2026",
+            "base": "2026-03-19",
+            "after": "2026-03-20",
+            "move_pct": 25.48
+          },
+          {
+            "report_date": "2026-06-04",
+            "timing": "pm",
+            "quarter": "Q1 2027",
+            "base": "2026-06-04",
+            "after": "2026-06-05",
+            "move_pct": -25.98
+          },
+          {
+            "report_date": "2026-09-03",
+            "timing": "pm",
+            "quarter": "Q2 2027",
+            "base": "2026-09-03",
+            "after": "2026-09-04",
+            "move_pct": -1.25
+          }
+        ],
+        "avg_abs": 21.93,
+        "ratio": 0.88,
+        "label": "Options pricing a move in line with recent reports",
+        "pre_change": {
+          "start": "2026-10-21",
+          "end": "2026-12-03",
+          "sessions": 30,
+          "change_pct": -11.09
+        }
+      }
+    },
+    {
+      "symbol": "RH",
+      "name": "RH",
+      "report_date": "2026-12-10",
+      "timing": "After close",
+      "price": 98.01,
+      "price_ts": "2026-12-04 03:59 PM ET",
+      "expiration": "2026-12-11",
+      "strike": 100.0,
+      "call_bid": 5.4,
+      "call_ask": 6.6,
+      "put_bid": 7.4,
+      "put_ask": 8.0,
+      "call_mid": 6.0,
+      "put_mid": 7.7,
+      "move_usd": 13.7,
+      "move_pct": 13.98,
+      "quote_ts": "2026-12-04 03:59 PM ET",
+      "long_dated": false,
+      "note": "",
+      "fundamentals": {
+        "period": "FQ2 2027",
+        "period_end": "2026-08-01",
+        "revenue": 922150000.0,
+        "gross_profit": 444853000.0,
+        "net_income": 60167000.0,
+        "net_margin": 6.52,
+        "eps": 2.7,
+        "eps_estimate": 1.78,
+        "eps_period": "Q2 2026",
+        "eps_report_date": "2026-09-10"
+      },
+      "profile": {
+        "market_cap": 1855642932.0,
+        "sector": "Retail Trade",
+        "industry": "Specialty Stores"
+      },
+      "correlations": {
+        "n_returns": 40,
+        "start": "2026-10-08",
+        "end": "2026-12-03",
+        "base": "2026-10-07",
+        "stocks": [
+          {
+            "symbol": "GIII",
+            "r": 0.62,
+            "etf": false
+          },
+          {
+            "symbol": "ASO",
+            "r": 0.56,
+            "etf": false
+          },
+          {
+            "symbol": "AZO",
+            "r": 0.52,
+            "etf": false
+          },
+          {
+            "symbol": "CHWY",
+            "r": 0.49,
+            "etf": false
+          }
+        ],
+        "etfs": [
+          {
+            "symbol": "XLY",
+            "r": 0.48,
+            "etf": true
+          },
+          {
+            "symbol": "XLP",
+            "r": 0.42,
+            "etf": true
+          },
+          {
+            "symbol": "SPY",
+            "r": 0.33,
+            "etf": true
+          }
+        ],
+        "candidates": 13
+      },
+      "options_activity": {
+        "open_interest": 80484.0,
+        "volume": 3910.0,
+        "total": 84394.0
+      },
+      "anticipated_rank": 10,
+      "past_moves": {
+        "moves": [
+          {
+            "report_date": "2025-12-11",
+            "timing": "pm",
+            "quarter": "Q3 2025",
+            "base": "2025-12-11",
+            "after": "2025-12-12",
+            "move_pct": 5.67
+          },
+          {
+            "report_date": "2026-03-31",
+            "timing": "pm",
+            "quarter": "Q4 2025",
+            "base": "2026-03-31",
+            "after": "2026-04-01",
+            "move_pct": -19.29
+          },
+          {
+            "report_date": "2026-06-11",
+            "timing": "pm",
+            "quarter": "Q1 2026",
+            "base": "2026-06-11",
+            "after": "2026-06-12",
+            "move_pct": -3.94
+          },
+          {
+            "report_date": "2026-09-10",
+            "timing": "pm",
+            "quarter": "Q2 2026",
+            "base": "2026-09-10",
+            "after": "2026-09-11",
+            "move_pct": 0.04
+          }
+        ],
+        "avg_abs": 7.23,
+        "ratio": 1.93,
+        "label": "Options pricing a bigger move than usual",
+        "pre_change": {
+          "start": "2026-10-21",
+          "end": "2026-12-03",
+          "sessions": 30,
+          "change_pct": -23.14
+        }
+      }
+    }
+  ],
+  "gaps": [
+    {
+      "symbol": "BRZE",
+      "reason": "missing or zero option bid/ask"
+    },
+    {
+      "symbol": "PLAB",
+      "reason": "ATM strike 25 more than 5% from price 26.33"
+    },
+    {
+      "symbol": "FIZZ",
+      "reason": "missing or zero option bid/ask"
+    }
+  ],
+  "calendar_notes": [
+    "Names come from Robinhood's high-market-cap earnings calendar for Dec 7 - Dec 11 (one day per call, none truncated; Dec 11 returned no high-market-cap reporters), curated to notable US companies. Not selected: the foreign or non-US-listed issuers on that calendar (SKHSY, BIRK, EMLAF) and the duplicate share class WLYB. REVG appears on Robinhood's calendar but its Robinhood instrument is inactive, so no quote or options are available. Nasdaq's calendar was not consulted this week. Only Robinhood data is published."
+  ],
+  "excluded": [
+    {
+      "symbol": "LULU",
+      "name": "lululemon athletica",
+      "reason": "US-only rule: headquarters Vancouver, British Columbia (Robinhood company profile)"
+    },
+    {
+      "symbol": "REVG",
+      "name": "REV Group",
+      "reason": "US-only rule: domicile not verified (no Robinhood company profile)"
+    }
+  ],
+  "featured": [
+    "AVGO",
+    "COST"
+  ],
+  "featured_basis": "two largest reporters by Robinhood market cap",
+  "cards_method": "Latest quarter: Robinhood quarterly financials (revenue, net income, net margin) and the most recent reported 'actual' EPS from Robinhood earnings results (may be an adjusted, non-GAAP figure). Correlated stocks: Pearson correlation of 40 daily close-to-close returns (split-adjusted regular-session closes from Robinhood) against a hand-picked candidate list of same-sector stocks and ETFs; top 4 stocks and top 3 ETFs shown. Correlation is not causation and says nothing about the earnings reaction.",
+  "anticipated_method": "Ranked by options activity: total open interest across all listed expirations plus the latest session's total options volume (contracts), from Robinhood market data retrieved Dec 4, 2026, 6:19 PM ET. A proxy for trader attention, not a forecast; names with missing data are listed last.",
+  "past_moves_method": "Past earnings moves: close of the last session before the report to the close of the first session after it (before-open reports: prior close -> report-day close; after-close reports: report-day close -> next close), using Robinhood earnings-results dates/timing and split-adjusted daily closes; up to the last 8 reported quarters. Ratio = this week's implied move / average absolute past move (shown when at least 4 past reports are available; >=1.15 bigger, <=0.85 smaller than usual). Non-directional; not a prediction or advice."
+}

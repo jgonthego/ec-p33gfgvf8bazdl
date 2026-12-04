@@ -40,22 +40,42 @@ MAX_STRIKE_DIST, LONG_GAP_DAYS = 0.05, 8
 
 # Curated notable / high-volume names (edit weekly). Name shown on page.
 TICKERS = {
- "CRM":"Salesforce", "SNOW":"Snowflake", "MRVL":"Marvell Technology",
- "MDB":"MongoDB", "OKTA":"Okta", "NTAP":"NetApp",
- "CRDO":"Credo Technology", "RBRK":"Rubrik", "DOCU":"Docusign",
- "VEEV":"Veeva Systems", "PATH":"UiPath", "S":"SentinelOne",
- "GWRE":"Guidewire Software", "ASAN":"Asana", "BOX":"Box",
- "GTLB":"GitLab", "CPRT":"Copart", "KR":"Kroger",
- "DG":"Dollar General", "ULTA":"Ulta Beauty", "M":"Macy's",
- "AEO":"American Eagle Outfitters", "FIVE":"Five Below", "SIG":"Signet Jewelers",
- "PVH":"PVH Corp.", "COO":"Cooper Companies", "HRL":"Hormel Foods",
- "CBRL":"Cracker Barrel", "DCI":"Donaldson", "SAIC":"Science Applications International",
- "HQY":"HealthEquity", "IOT":"Samsara",
+ "TOL":"Toll Brothers",
+ "GIII":"G-III Apparel Group",
+ "SUNB":"Sunbelt",
+ "NAVN":"Navan",
+ "KFY":"Korn Ferry",
+ "CASY":"Casey's General Stores",
+ "WLY":"John Wiley & Sons",
+ "SNPS":"Synopsys",
+ "AZO":"AutoZone",
+ "LULU":"lululemon athletica",
+ "UNFI":"United Natural Foods",
+ "AVAV":"AeroVironment",
+ "OLLI":"Ollie's Bargain Outlet",
+ "BRC":"Brady Corp.",
+ "CNM":"Core & Main",
+ "THO":"Thor Industries",
+ "SAIL":"SailPoint",
+ "BRZE":"Braze",
+ "ASO":"Academy Sports + Outdoors",
+ "ADBE":"Adobe",
+ "CPB":"Campbell's",
+ "MTN":"Vail Resorts",
+ "PLAB":"Photronics",
+ "AVGO":"Broadcom",
+ "CHWY":"Chewy",
+ "REVG":"REV Group",
+ "RH":"RH",
+ "UEC":"Uranium Energy",
+ "FIZZ":"National Beverage",
+ "COST":"Costco",
+ "CIEN":"Ciena",
+ "PL":"Planet Labs",
 }
 
-# Candidate peers for correlation (same-sector names + broad/sector ETFs). Edit as TICKERS change.
-# Candidate correlation peers: same-group reporters + sector ETFs (connector result-size limits, Nov 2026).
-_X = {'CRM': ['SNOW', 'MDB', 'OKTA', 'DOCU', 'VEEV', 'PATH', 'S', 'GWRE', 'ASAN', 'BOX', 'GTLB', 'RBRK', 'IOT', 'IGV', 'QQQ'], 'SNOW': ['CRM', 'MDB', 'OKTA', 'DOCU', 'VEEV', 'PATH', 'S', 'GWRE', 'ASAN', 'BOX', 'GTLB', 'RBRK', 'IOT', 'IGV', 'QQQ'], 'MDB': ['CRM', 'SNOW', 'OKTA', 'DOCU', 'VEEV', 'PATH', 'S', 'GWRE', 'ASAN', 'BOX', 'GTLB', 'RBRK', 'IOT', 'IGV', 'QQQ'], 'OKTA': ['CRM', 'SNOW', 'MDB', 'DOCU', 'VEEV', 'PATH', 'S', 'GWRE', 'ASAN', 'BOX', 'GTLB', 'RBRK', 'IOT', 'IGV', 'QQQ'], 'DOCU': ['CRM', 'SNOW', 'MDB', 'OKTA', 'VEEV', 'PATH', 'S', 'GWRE', 'ASAN', 'BOX', 'GTLB', 'RBRK', 'IOT', 'IGV', 'QQQ'], 'VEEV': ['CRM', 'SNOW', 'MDB', 'OKTA', 'DOCU', 'PATH', 'S', 'GWRE', 'ASAN', 'BOX', 'GTLB', 'RBRK', 'IOT', 'IGV', 'QQQ'], 'PATH': ['CRM', 'SNOW', 'MDB', 'OKTA', 'DOCU', 'VEEV', 'S', 'GWRE', 'ASAN', 'BOX', 'GTLB', 'RBRK', 'IOT', 'IGV', 'QQQ'], 'S': ['CRM', 'SNOW', 'MDB', 'OKTA', 'DOCU', 'VEEV', 'PATH', 'GWRE', 'ASAN', 'BOX', 'GTLB', 'RBRK', 'IOT', 'IGV', 'QQQ'], 'GWRE': ['CRM', 'SNOW', 'MDB', 'OKTA', 'DOCU', 'VEEV', 'PATH', 'S', 'ASAN', 'BOX', 'GTLB', 'RBRK', 'IOT', 'IGV', 'QQQ'], 'ASAN': ['CRM', 'SNOW', 'MDB', 'OKTA', 'DOCU', 'VEEV', 'PATH', 'S', 'GWRE', 'BOX', 'GTLB', 'RBRK', 'IOT', 'IGV', 'QQQ'], 'BOX': ['CRM', 'SNOW', 'MDB', 'OKTA', 'DOCU', 'VEEV', 'PATH', 'S', 'GWRE', 'ASAN', 'GTLB', 'RBRK', 'IOT', 'IGV', 'QQQ'], 'GTLB': ['CRM', 'SNOW', 'MDB', 'OKTA', 'DOCU', 'VEEV', 'PATH', 'S', 'GWRE', 'ASAN', 'BOX', 'RBRK', 'IOT', 'IGV', 'QQQ'], 'RBRK': ['CRM', 'SNOW', 'MDB', 'OKTA', 'DOCU', 'VEEV', 'PATH', 'S', 'GWRE', 'ASAN', 'BOX', 'GTLB', 'IOT', 'IGV', 'QQQ'], 'IOT': ['CRM', 'SNOW', 'MDB', 'OKTA', 'DOCU', 'VEEV', 'PATH', 'S', 'GWRE', 'ASAN', 'BOX', 'GTLB', 'RBRK', 'IGV', 'QQQ'], 'MRVL': ['CRDO', 'NTAP', 'SMH', 'QQQ'], 'CRDO': ['MRVL', 'NTAP', 'SMH', 'QQQ'], 'NTAP': ['MRVL', 'CRDO', 'SMH', 'QQQ'], 'KR': ['DG', 'ULTA', 'M', 'AEO', 'FIVE', 'SIG', 'PVH', 'XLY', 'XLP'], 'DG': ['KR', 'ULTA', 'M', 'AEO', 'FIVE', 'SIG', 'PVH', 'XLY', 'XLP'], 'ULTA': ['KR', 'DG', 'M', 'AEO', 'FIVE', 'SIG', 'PVH', 'XLY', 'XLP'], 'M': ['KR', 'DG', 'ULTA', 'AEO', 'FIVE', 'SIG', 'PVH', 'XLY', 'XLP'], 'AEO': ['KR', 'DG', 'ULTA', 'M', 'FIVE', 'SIG', 'PVH', 'XLY', 'XLP'], 'FIVE': ['KR', 'DG', 'ULTA', 'M', 'AEO', 'SIG', 'PVH', 'XLY', 'XLP'], 'SIG': ['KR', 'DG', 'ULTA', 'M', 'AEO', 'FIVE', 'PVH', 'XLY', 'XLP'], 'PVH': ['KR', 'DG', 'ULTA', 'M', 'AEO', 'FIVE', 'SIG', 'XLY', 'XLP'], 'CPRT': ['DCI', 'SAIC', 'XLI'], 'DCI': ['CPRT', 'SAIC', 'XLI'], 'SAIC': ['CPRT', 'DCI', 'XLI'], 'COO': ['HQY', 'XLV'], 'HQY': ['COO', 'XLV'], 'HRL': ['CBRL', 'XLP', 'XLY'], 'CBRL': ['HRL', 'XLP', 'XLY']}
+# Candidate correlation peers: same-group reporters + US ETFs (connector result-size limits).
+_X = {'GIII': ['CASY', 'AZO', 'LULU', 'UNFI', 'OLLI', 'ASO', 'CHWY', 'RH', 'COST', 'FIZZ', 'CPB', 'XLY', 'XLP'], 'CASY': ['GIII', 'AZO', 'LULU', 'UNFI', 'OLLI', 'ASO', 'CHWY', 'RH', 'COST', 'FIZZ', 'CPB', 'XLY', 'XLP'], 'AZO': ['GIII', 'CASY', 'LULU', 'UNFI', 'OLLI', 'ASO', 'CHWY', 'RH', 'COST', 'FIZZ', 'CPB', 'XLY', 'XLP'], 'LULU': ['GIII', 'CASY', 'AZO', 'UNFI', 'OLLI', 'ASO', 'CHWY', 'RH', 'COST', 'FIZZ', 'CPB', 'XLY', 'XLP'], 'UNFI': ['GIII', 'CASY', 'AZO', 'LULU', 'OLLI', 'ASO', 'CHWY', 'RH', 'COST', 'FIZZ', 'CPB', 'XLY', 'XLP'], 'OLLI': ['GIII', 'CASY', 'AZO', 'LULU', 'UNFI', 'ASO', 'CHWY', 'RH', 'COST', 'FIZZ', 'CPB', 'XLY', 'XLP'], 'ASO': ['GIII', 'CASY', 'AZO', 'LULU', 'UNFI', 'OLLI', 'CHWY', 'RH', 'COST', 'FIZZ', 'CPB', 'XLY', 'XLP'], 'CHWY': ['GIII', 'CASY', 'AZO', 'LULU', 'UNFI', 'OLLI', 'ASO', 'RH', 'COST', 'FIZZ', 'CPB', 'XLY', 'XLP'], 'RH': ['GIII', 'CASY', 'AZO', 'LULU', 'UNFI', 'OLLI', 'ASO', 'CHWY', 'COST', 'FIZZ', 'CPB', 'XLY', 'XLP'], 'COST': ['GIII', 'CASY', 'AZO', 'LULU', 'UNFI', 'OLLI', 'ASO', 'CHWY', 'RH', 'FIZZ', 'CPB', 'XLY', 'XLP'], 'FIZZ': ['GIII', 'CASY', 'AZO', 'LULU', 'UNFI', 'OLLI', 'ASO', 'CHWY', 'RH', 'COST', 'CPB', 'XLY', 'XLP'], 'CPB': ['GIII', 'CASY', 'AZO', 'LULU', 'UNFI', 'OLLI', 'ASO', 'CHWY', 'RH', 'COST', 'FIZZ', 'XLY', 'XLP'], 'ADBE': ['SNPS', 'BRZE', 'SAIL', 'NAVN', 'WLY', 'KFY', 'IGV', 'QQQ'], 'SNPS': ['ADBE', 'BRZE', 'SAIL', 'NAVN', 'WLY', 'KFY', 'IGV', 'QQQ'], 'BRZE': ['ADBE', 'SNPS', 'SAIL', 'NAVN', 'WLY', 'KFY', 'IGV', 'QQQ'], 'SAIL': ['ADBE', 'SNPS', 'BRZE', 'NAVN', 'WLY', 'KFY', 'IGV', 'QQQ'], 'NAVN': ['ADBE', 'SNPS', 'BRZE', 'SAIL', 'WLY', 'KFY', 'IGV', 'QQQ'], 'WLY': ['ADBE', 'SNPS', 'BRZE', 'SAIL', 'NAVN', 'KFY', 'IGV', 'QQQ'], 'KFY': ['ADBE', 'SNPS', 'BRZE', 'SAIL', 'NAVN', 'WLY', 'IGV', 'QQQ'], 'AVGO': ['CIEN', 'PLAB', 'PL', 'AVAV', 'SMH', 'QQQ'], 'CIEN': ['AVGO', 'PLAB', 'PL', 'AVAV', 'SMH', 'QQQ'], 'PLAB': ['AVGO', 'CIEN', 'PL', 'AVAV', 'SMH', 'QQQ'], 'PL': ['AVGO', 'CIEN', 'PLAB', 'AVAV', 'SMH', 'QQQ'], 'AVAV': ['AVGO', 'CIEN', 'PLAB', 'PL', 'SMH', 'QQQ'], 'TOL': ['BRC', 'CNM', 'THO', 'REVG', 'MTN', 'SUNB', 'UEC', 'XLI', 'XHB'], 'BRC': ['TOL', 'CNM', 'THO', 'REVG', 'MTN', 'SUNB', 'UEC', 'XLI', 'XHB'], 'CNM': ['TOL', 'BRC', 'THO', 'REVG', 'MTN', 'SUNB', 'UEC', 'XLI', 'XHB'], 'THO': ['TOL', 'BRC', 'CNM', 'REVG', 'MTN', 'SUNB', 'UEC', 'XLI', 'XHB'], 'REVG': ['TOL', 'BRC', 'CNM', 'THO', 'MTN', 'SUNB', 'UEC', 'XLI', 'XHB'], 'MTN': ['TOL', 'BRC', 'CNM', 'THO', 'REVG', 'SUNB', 'UEC', 'XLI', 'XHB'], 'SUNB': ['TOL', 'BRC', 'CNM', 'THO', 'REVG', 'MTN', 'UEC', 'XLI', 'XHB'], 'UEC': ['TOL', 'BRC', 'CNM', 'THO', 'REVG', 'MTN', 'SUNB', 'XLI', 'XHB']}
 PEERS = {s: sorted(set(_X.get(s, [])) | {"SPY"} - {s}) for s in TICKERS}
 ETFS = {"SPY","QQQ","IWM","DIA","XLF","KRE","KBE","KIE","XLI","XLE","XLV","XLK","XLY","XLP","XLU","XLB","XLC","SMH","IGV","IHI",
         "ITA","JETS","IYT","OIH","AMLP","XME","XHB","ITB","EUFN","EWW","GDX","GLD","TAN","ICLN","ARKK"}
@@ -77,7 +97,7 @@ FEATURED = []       # e.g. ["NFLX","TSLA"]; empty = the two largest reporters by
 
 # Cross-check notes (checked against a public calendar for missing names; only Robinhood data is published).
 CROSSCHECK_NOTES = [
- "Names come from Robinhood's high-market-cap earnings calendar for Nov 30 - Dec 4 (one day per call, none truncated), curated to notable US companies. Not selected: foreign issuers on that calendar (for example CHA, TCOM, NIO, BNS, BMO, RY, TD, CM, DSGX, VFS) and many smaller US names. A per-symbol Robinhood calendar query for other well-known names (LULU, CIEN, AVGO, GME, ZS, ADBE, CHWY and others) returned no report this week. Nasdaq's calendar was not consulted this week. Only Robinhood data is published.",
+ "Names come from Robinhood's high-market-cap earnings calendar for Dec 7 - Dec 11 (one day per call, none truncated; Dec 11 returned no high-market-cap reporters), curated to notable US companies. Not selected: the foreign or non-US-listed issuers on that calendar (SKHSY, BIRK, EMLAF) and the duplicate share class WLYB. REVG appears on Robinhood's calendar but its Robinhood instrument is inactive, so no quote or options are available. Nasdaq's calendar was not consulted this week. Only Robinhood data is published.",
 ]
 
 def et(s):
