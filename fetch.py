@@ -40,42 +40,31 @@ MAX_STRIKE_DIST, LONG_GAP_DAYS = 0.05, 8
 
 # Curated notable / high-volume names (edit weekly). Name shown on page.
 TICKERS = {
- "TOL":"Toll Brothers",
- "GIII":"G-III Apparel Group",
- "SUNB":"Sunbelt",
- "NAVN":"Navan",
- "KFY":"Korn Ferry",
- "CASY":"Casey's General Stores",
- "WLY":"John Wiley & Sons",
- "SNPS":"Synopsys",
- "AZO":"AutoZone",
- "LULU":"lululemon athletica",
- "UNFI":"United Natural Foods",
- "AVAV":"AeroVironment",
- "OLLI":"Ollie's Bargain Outlet",
- "BRC":"Brady Corp.",
- "CNM":"Core & Main",
- "THO":"Thor Industries",
- "SAIL":"SailPoint",
- "BRZE":"Braze",
- "ASO":"Academy Sports + Outdoors",
- "ADBE":"Adobe",
- "CPB":"Campbell's",
- "MTN":"Vail Resorts",
- "PLAB":"Photronics",
- "AVGO":"Broadcom",
- "CHWY":"Chewy",
- "REVG":"REV Group",
- "RH":"RH",
- "UEC":"Uranium Energy",
- "FIZZ":"National Beverage",
- "COST":"Costco",
- "CIEN":"Ciena",
- "PL":"Planet Labs",
+ "ORCL":"Oracle",
+ "KMTS":"Kestra Medical Technologies",
+ "HEI":"HEICO",
+ "NDSN":"Nordson",
+ "WOR":"Worthington Enterprises",
+ "JBL":"Jabil",
+ "TTC":"Toro",
+ "MLKN":"MillerKnoll",
+ "LEN":"Lennar",
+ "ABM":"ABM Industries",
+ "CTAS":"Cintas",
+ "KMX":"CarMax",
+ "NKE":"Nike",
+ "MU":"Micron Technology",
+ "BB":"BlackBerry",
+ "FDS":"FactSet",
+ "GIS":"General Mills",
+ "ACN":"Accenture",
+ "DRI":"Darden Restaurants",
+ "CCL":"Carnival Corporation",
+ "CUK":"Carnival plc",
 }
 
 # Candidate correlation peers: same-group reporters + US ETFs (connector result-size limits).
-_X = {'GIII': ['CASY', 'AZO', 'LULU', 'UNFI', 'OLLI', 'ASO', 'CHWY', 'RH', 'COST', 'FIZZ', 'CPB', 'XLY', 'XLP'], 'CASY': ['GIII', 'AZO', 'LULU', 'UNFI', 'OLLI', 'ASO', 'CHWY', 'RH', 'COST', 'FIZZ', 'CPB', 'XLY', 'XLP'], 'AZO': ['GIII', 'CASY', 'LULU', 'UNFI', 'OLLI', 'ASO', 'CHWY', 'RH', 'COST', 'FIZZ', 'CPB', 'XLY', 'XLP'], 'LULU': ['GIII', 'CASY', 'AZO', 'UNFI', 'OLLI', 'ASO', 'CHWY', 'RH', 'COST', 'FIZZ', 'CPB', 'XLY', 'XLP'], 'UNFI': ['GIII', 'CASY', 'AZO', 'LULU', 'OLLI', 'ASO', 'CHWY', 'RH', 'COST', 'FIZZ', 'CPB', 'XLY', 'XLP'], 'OLLI': ['GIII', 'CASY', 'AZO', 'LULU', 'UNFI', 'ASO', 'CHWY', 'RH', 'COST', 'FIZZ', 'CPB', 'XLY', 'XLP'], 'ASO': ['GIII', 'CASY', 'AZO', 'LULU', 'UNFI', 'OLLI', 'CHWY', 'RH', 'COST', 'FIZZ', 'CPB', 'XLY', 'XLP'], 'CHWY': ['GIII', 'CASY', 'AZO', 'LULU', 'UNFI', 'OLLI', 'ASO', 'RH', 'COST', 'FIZZ', 'CPB', 'XLY', 'XLP'], 'RH': ['GIII', 'CASY', 'AZO', 'LULU', 'UNFI', 'OLLI', 'ASO', 'CHWY', 'COST', 'FIZZ', 'CPB', 'XLY', 'XLP'], 'COST': ['GIII', 'CASY', 'AZO', 'LULU', 'UNFI', 'OLLI', 'ASO', 'CHWY', 'RH', 'FIZZ', 'CPB', 'XLY', 'XLP'], 'FIZZ': ['GIII', 'CASY', 'AZO', 'LULU', 'UNFI', 'OLLI', 'ASO', 'CHWY', 'RH', 'COST', 'CPB', 'XLY', 'XLP'], 'CPB': ['GIII', 'CASY', 'AZO', 'LULU', 'UNFI', 'OLLI', 'ASO', 'CHWY', 'RH', 'COST', 'FIZZ', 'XLY', 'XLP'], 'ADBE': ['SNPS', 'BRZE', 'SAIL', 'NAVN', 'WLY', 'KFY', 'IGV', 'QQQ'], 'SNPS': ['ADBE', 'BRZE', 'SAIL', 'NAVN', 'WLY', 'KFY', 'IGV', 'QQQ'], 'BRZE': ['ADBE', 'SNPS', 'SAIL', 'NAVN', 'WLY', 'KFY', 'IGV', 'QQQ'], 'SAIL': ['ADBE', 'SNPS', 'BRZE', 'NAVN', 'WLY', 'KFY', 'IGV', 'QQQ'], 'NAVN': ['ADBE', 'SNPS', 'BRZE', 'SAIL', 'WLY', 'KFY', 'IGV', 'QQQ'], 'WLY': ['ADBE', 'SNPS', 'BRZE', 'SAIL', 'NAVN', 'KFY', 'IGV', 'QQQ'], 'KFY': ['ADBE', 'SNPS', 'BRZE', 'SAIL', 'NAVN', 'WLY', 'IGV', 'QQQ'], 'AVGO': ['CIEN', 'PLAB', 'PL', 'AVAV', 'SMH', 'QQQ'], 'CIEN': ['AVGO', 'PLAB', 'PL', 'AVAV', 'SMH', 'QQQ'], 'PLAB': ['AVGO', 'CIEN', 'PL', 'AVAV', 'SMH', 'QQQ'], 'PL': ['AVGO', 'CIEN', 'PLAB', 'AVAV', 'SMH', 'QQQ'], 'AVAV': ['AVGO', 'CIEN', 'PLAB', 'PL', 'SMH', 'QQQ'], 'TOL': ['BRC', 'CNM', 'THO', 'REVG', 'MTN', 'SUNB', 'UEC', 'XLI', 'XHB'], 'BRC': ['TOL', 'CNM', 'THO', 'REVG', 'MTN', 'SUNB', 'UEC', 'XLI', 'XHB'], 'CNM': ['TOL', 'BRC', 'THO', 'REVG', 'MTN', 'SUNB', 'UEC', 'XLI', 'XHB'], 'THO': ['TOL', 'BRC', 'CNM', 'REVG', 'MTN', 'SUNB', 'UEC', 'XLI', 'XHB'], 'REVG': ['TOL', 'BRC', 'CNM', 'THO', 'MTN', 'SUNB', 'UEC', 'XLI', 'XHB'], 'MTN': ['TOL', 'BRC', 'CNM', 'THO', 'REVG', 'SUNB', 'UEC', 'XLI', 'XHB'], 'SUNB': ['TOL', 'BRC', 'CNM', 'THO', 'REVG', 'MTN', 'UEC', 'XLI', 'XHB'], 'UEC': ['TOL', 'BRC', 'CNM', 'THO', 'REVG', 'MTN', 'SUNB', 'XLI', 'XHB']}
+_X = {'ORCL': ['MU', 'ACN', 'FDS', 'BB', 'JBL', 'QQQ', 'SMH', 'IGV'], 'MU': ['ORCL', 'ACN', 'FDS', 'BB', 'JBL', 'QQQ', 'SMH', 'IGV'], 'ACN': ['ORCL', 'MU', 'FDS', 'BB', 'JBL', 'QQQ', 'SMH', 'IGV'], 'FDS': ['ORCL', 'MU', 'ACN', 'BB', 'JBL', 'QQQ', 'SMH', 'IGV'], 'BB': ['ORCL', 'MU', 'ACN', 'FDS', 'JBL', 'QQQ', 'SMH', 'IGV'], 'JBL': ['ORCL', 'MU', 'ACN', 'FDS', 'BB', 'QQQ', 'SMH', 'IGV', 'HEI', 'NDSN', 'WOR', 'TTC', 'ABM', 'CTAS', 'XLI'], 'HEI': ['NDSN', 'WOR', 'TTC', 'ABM', 'CTAS', 'JBL', 'XLI'], 'NDSN': ['HEI', 'WOR', 'TTC', 'ABM', 'CTAS', 'JBL', 'XLI'], 'WOR': ['HEI', 'NDSN', 'TTC', 'ABM', 'CTAS', 'JBL', 'XLI'], 'TTC': ['HEI', 'NDSN', 'WOR', 'ABM', 'CTAS', 'JBL', 'XLI'], 'ABM': ['HEI', 'NDSN', 'WOR', 'TTC', 'CTAS', 'JBL', 'XLI'], 'CTAS': ['HEI', 'NDSN', 'WOR', 'TTC', 'ABM', 'JBL', 'XLI'], 'LEN': ['MLKN', 'KMX', 'NKE', 'GIS', 'DRI', 'CCL', 'CUK', 'XLY', 'XLP', 'XHB'], 'MLKN': ['LEN', 'KMX', 'NKE', 'GIS', 'DRI', 'CCL', 'CUK', 'XLY', 'XLP', 'XHB'], 'KMX': ['LEN', 'MLKN', 'NKE', 'GIS', 'DRI', 'CCL', 'CUK', 'XLY', 'XLP', 'XHB'], 'NKE': ['LEN', 'MLKN', 'KMX', 'GIS', 'DRI', 'CCL', 'CUK', 'XLY', 'XLP', 'XHB'], 'GIS': ['LEN', 'MLKN', 'KMX', 'NKE', 'DRI', 'CCL', 'CUK', 'XLY', 'XLP', 'XHB'], 'DRI': ['LEN', 'MLKN', 'KMX', 'NKE', 'GIS', 'CCL', 'CUK', 'XLY', 'XLP', 'XHB'], 'CCL': ['LEN', 'MLKN', 'KMX', 'NKE', 'GIS', 'DRI', 'CUK', 'XLY', 'XLP', 'XHB'], 'CUK': ['LEN', 'MLKN', 'KMX', 'NKE', 'GIS', 'DRI', 'CCL', 'XLY', 'XLP', 'XHB'], 'KMTS': ['XLV']}
 PEERS = {s: sorted(set(_X.get(s, [])) | {"SPY"} - {s}) for s in TICKERS}
 ETFS = {"SPY","QQQ","IWM","DIA","XLF","KRE","KBE","KIE","XLI","XLE","XLV","XLK","XLY","XLP","XLU","XLB","XLC","SMH","IGV","IHI",
         "ITA","JETS","IYT","OIH","AMLP","XME","XHB","ITB","EUFN","EWW","GDX","GLD","TAN","ICLN","ARKK"}
@@ -97,7 +86,7 @@ FEATURED = []       # e.g. ["NFLX","TSLA"]; empty = the two largest reporters by
 
 # Cross-check notes (checked against a public calendar for missing names; only Robinhood data is published).
 CROSSCHECK_NOTES = [
- "Names come from Robinhood's high-market-cap earnings calendar for Dec 7 - Dec 11 (one day per call, none truncated; Dec 11 returned no high-market-cap reporters), curated to notable US companies. Not selected: the foreign or non-US-listed issuers on that calendar (SKHSY, BIRK, EMLAF) and the duplicate share class WLYB. REVG appears on Robinhood's calendar but its Robinhood instrument is inactive, so no quote or options are available. Nasdaq's calendar was not consulted this week. Only Robinhood data is published.",
+ "Names come from Robinhood's high-market-cap earnings calendar for Dec 14 - Dec 18 (one day per call, none truncated), curated to notable companies; a Robinhood per-ticker calendar lookup for other widely followed names (e.g. FDX, PAYX, CAG, JEF, KBH, LW, DAL) showed no report this week, and smaller names that did report (FCEL, WGO) were not selected. Foreign issuers on the calendar are removed by the US-only rule (ACN, BB, CUK); CUK's Robinhood instrument is inactive. Nasdaq's calendar was not consulted. Only Robinhood data is published.",
 ]
 
 def et(s):
