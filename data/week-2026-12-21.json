@@ -1,0 +1,282 @@
+{
+  "week_of": "2026-12-21",
+  "retrieved": "Dec 18, 2026, 6:22 PM ET",
+  "source": "Robinhood market data",
+  "method": "Expected move = (ATM call mid + ATM put mid) for the first expiration on or after the report date (strictly after it for after-close or unconfirmed-time reports, since a same-day expiry settles before the release), divided by the stock's last regular-session trade price. Mid = (bid+ask)/2.",
+  "selection": "Notable, widely held, or high-volume US-domiciled companies reporting this week, curated by hand (US = headquartered in a US state per Robinhood's company profile; foreign issuers and ADRs are excluded).",
+  "rows": [
+    {
+      "symbol": "PAYX",
+      "name": "Paychex",
+      "report_date": "2026-12-22",
+      "timing": "Before open",
+      "price": 109.83,
+      "price_ts": "2026-12-18 03:59 PM ET",
+      "expiration": "2027-01-15",
+      "strike": 110.0,
+      "call_bid": 3.9,
+      "call_ask": 5.1,
+      "put_bid": 3.5,
+      "put_ask": 5.0,
+      "call_mid": 4.5,
+      "put_mid": 4.25,
+      "move_usd": 8.75,
+      "move_pct": 7.97,
+      "quote_ts": "2026-12-18 03:59 PM ET",
+      "long_dated": true,
+      "note": "Nearest expiry 2027-01-15 is 24 days after report (no weekly listed); figure includes non-earnings time value.",
+      "fundamentals": {
+        "period": "FQ1 2027",
+        "period_end": "2026-08-31",
+        "revenue": 1630500000.0,
+        "gross_profit": 1200400000.0,
+        "net_income": 429700000.0,
+        "net_margin": 26.35,
+        "eps": 1.34,
+        "eps_estimate": 1.32,
+        "eps_period": "Q1 2027",
+        "eps_report_date": "2026-09-23"
+      },
+      "profile": {
+        "market_cap": 39097333554.74945,
+        "sector": "Technology Services",
+        "industry": "Data Processing Services"
+      },
+      "correlations": {
+        "n_returns": 40,
+        "start": "2026-10-22",
+        "end": "2026-12-17",
+        "base": "2026-10-21",
+        "stocks": [],
+        "etfs": [
+          {
+            "symbol": "SPY",
+            "r": -0.12,
+            "etf": true
+          },
+          {
+            "symbol": "IGV",
+            "r": -0.14,
+            "etf": true
+          },
+          {
+            "symbol": "QQQ",
+            "r": -0.31,
+            "etf": true
+          }
+        ],
+        "candidates": 4
+      },
+      "options_activity": {
+        "open_interest": 39599.0,
+        "volume": 2845.0,
+        "total": 42444.0
+      },
+      "anticipated_rank": 2,
+      "past_moves": {
+        "moves": [
+          {
+            "report_date": "2025-06-25",
+            "timing": "am",
+            "quarter": "Q4 2025",
+            "base": "2025-06-24",
+            "after": "2025-06-25",
+            "move_pct": -9.4
+          },
+          {
+            "report_date": "2025-09-30",
+            "timing": "am",
+            "quarter": "Q1 2026",
+            "base": "2025-09-29",
+            "after": "2025-09-30",
+            "move_pct": -1.38
+          },
+          {
+            "report_date": "2025-12-19",
+            "timing": "am",
+            "quarter": "Q2 2026",
+            "base": "2025-12-18",
+            "after": "2025-12-19",
+            "move_pct": -1.72
+          },
+          {
+            "report_date": "2026-03-25",
+            "timing": "am",
+            "quarter": "Q3 2026",
+            "base": "2026-03-24",
+            "after": "2026-03-25",
+            "move_pct": 3.03
+          },
+          {
+            "report_date": "2026-06-24",
+            "timing": "am",
+            "quarter": "Q4 2026",
+            "base": "2026-06-23",
+            "after": "2026-06-24",
+            "move_pct": -1.72
+          },
+          {
+            "report_date": "2026-09-23",
+            "timing": "am",
+            "quarter": "Q1 2027",
+            "base": "2026-09-22",
+            "after": "2026-09-23",
+            "move_pct": -8.77
+          }
+        ],
+        "avg_abs": 4.34,
+        "ratio": 1.84,
+        "label": "Options pricing a bigger move than usual",
+        "pre_change": {
+          "start": "2026-11-04",
+          "end": "2026-12-17",
+          "sessions": 30,
+          "change_pct": -9.16
+        }
+      }
+    },
+    {
+      "symbol": "KBH",
+      "name": "KB Home",
+      "report_date": "2026-12-22",
+      "timing": "After close",
+      "price": 39.52,
+      "price_ts": "2026-12-18 03:59 PM ET",
+      "expiration": "2027-01-15",
+      "strike": 40.0,
+      "call_bid": 1.95,
+      "call_ask": 2.75,
+      "put_bid": 2.2,
+      "put_ask": 2.65,
+      "call_mid": 2.35,
+      "put_mid": 2.425,
+      "move_usd": 4.78,
+      "move_pct": 12.08,
+      "quote_ts": "2026-12-18 03:59 PM ET",
+      "long_dated": true,
+      "note": "Nearest expiry 2027-01-15 is 24 days after report (no weekly listed); figure includes non-earnings time value.",
+      "fundamentals": {
+        "period": null,
+        "period_end": null,
+        "revenue": null,
+        "gross_profit": null,
+        "net_income": null,
+        "net_margin": null,
+        "eps": 1.05,
+        "eps_estimate": 0.9,
+        "eps_period": "Q3 2026",
+        "eps_report_date": "2026-09-22"
+      },
+      "profile": {
+        "market_cap": 2401343334.627913,
+        "sector": "Consumer Durables",
+        "industry": "Homebuilding"
+      },
+      "correlations": {
+        "n_returns": 40,
+        "start": "2026-10-22",
+        "end": "2026-12-17",
+        "base": "2026-10-21",
+        "stocks": [],
+        "etfs": [
+          {
+            "symbol": "ITB",
+            "r": 0.94,
+            "etf": true
+          },
+          {
+            "symbol": "XHB",
+            "r": 0.87,
+            "etf": true
+          },
+          {
+            "symbol": "XLY",
+            "r": 0.48,
+            "etf": true
+          }
+        ],
+        "candidates": 4
+      },
+      "options_activity": {
+        "open_interest": 41976.0,
+        "volume": 2883.0,
+        "total": 44859.0
+      },
+      "anticipated_rank": 1,
+      "past_moves": {
+        "moves": [
+          {
+            "report_date": "2025-06-23",
+            "timing": "pm",
+            "quarter": "Q2 2025",
+            "base": "2025-06-23",
+            "after": "2025-06-24",
+            "move_pct": -0.45
+          },
+          {
+            "report_date": "2025-09-24",
+            "timing": "pm",
+            "quarter": "Q3 2025",
+            "base": "2025-09-24",
+            "after": "2025-09-25",
+            "move_pct": -0.63
+          },
+          {
+            "report_date": "2025-12-18",
+            "timing": "pm",
+            "quarter": "Q4 2025",
+            "base": "2025-12-18",
+            "after": "2025-12-19",
+            "move_pct": -8.54
+          },
+          {
+            "report_date": "2026-03-24",
+            "timing": "pm",
+            "quarter": "Q1 2026",
+            "base": "2026-03-24",
+            "after": "2026-03-25",
+            "move_pct": -1.55
+          },
+          {
+            "report_date": "2026-06-23",
+            "timing": "pm",
+            "quarter": "Q2 2026",
+            "base": "2026-06-23",
+            "after": "2026-06-24",
+            "move_pct": 16.65
+          },
+          {
+            "report_date": "2026-09-22",
+            "timing": "pm",
+            "quarter": "Q3 2026",
+            "base": "2026-09-22",
+            "after": "2026-09-23",
+            "move_pct": -2.96
+          }
+        ],
+        "avg_abs": 5.13,
+        "ratio": 2.35,
+        "label": "Options pricing a bigger move than usual",
+        "pre_change": {
+          "start": "2026-11-04",
+          "end": "2026-12-17",
+          "sessions": 30,
+          "change_pct": -23.61
+        }
+      }
+    }
+  ],
+  "gaps": [],
+  "calendar_notes": [
+    "Christmas week: US markets close early (1:00 PM ET) on Thu Dec 24 and are closed on Fri Dec 25. Names come from Robinhood's earnings calendar for Dec 21 - Dec 25, 2026 (one day per call, both with and without the high-market-cap filter; none truncated), which lists PAYX and KBH plus smaller names (RFIL, SRXH and micro-caps) that were not selected, as in prior weeks. A Robinhood symbol-filtered calendar lookup for other widely followed names (e.g. FDX, CAG, JEF, LW, DAL, AYI, APOG, NEOG, SCHL, STZ) showed no report this week. Nasdaq's calendar could not be loaded for the cross-check this week (requests timed out); public weekly earnings previews list only PAYX and KBH as large reporters. Only Robinhood data is published."
+  ],
+  "excluded": [],
+  "featured": [
+    "PAYX",
+    "KBH"
+  ],
+  "featured_basis": "two largest reporters by Robinhood market cap",
+  "cards_method": "Latest quarter: Robinhood quarterly financials (revenue, net income, net margin) and the most recent reported 'actual' EPS from Robinhood earnings results (may be an adjusted, non-GAAP figure). Correlated stocks: Pearson correlation of 40 daily close-to-close returns (split-adjusted regular-session closes from Robinhood) against a hand-picked candidate list of same-sector stocks and ETFs; top 4 stocks and top 3 ETFs shown. Correlation is not causation and says nothing about the earnings reaction.",
+  "anticipated_method": "Ranked by options activity: total open interest across all listed expirations plus the latest session's total options volume (contracts), from Robinhood market data retrieved Dec 18, 2026, 6:22 PM ET. A proxy for trader attention, not a forecast; names with missing data are listed last.",
+  "past_moves_method": "Past earnings moves: close of the last session before the report to the close of the first session after it (before-open reports: prior close -> report-day close; after-close reports: report-day close -> next close), using Robinhood earnings-results dates/timing and split-adjusted daily closes; up to the last 8 reported quarters. Ratio = this week's implied move / average absolute past move (shown when at least 4 past reports are available; >=1.15 bigger, <=0.85 smaller than usual). Non-directional; not a prediction or advice."
+}

@@ -40,31 +40,12 @@ MAX_STRIKE_DIST, LONG_GAP_DAYS = 0.05, 8
 
 # Curated notable / high-volume names (edit weekly). Name shown on page.
 TICKERS = {
- "ORCL":"Oracle",
- "KMTS":"Kestra Medical Technologies",
- "HEI":"HEICO",
- "NDSN":"Nordson",
- "WOR":"Worthington Enterprises",
- "JBL":"Jabil",
- "TTC":"Toro",
- "MLKN":"MillerKnoll",
- "LEN":"Lennar",
- "ABM":"ABM Industries",
- "CTAS":"Cintas",
- "KMX":"CarMax",
- "NKE":"Nike",
- "MU":"Micron Technology",
- "BB":"BlackBerry",
- "FDS":"FactSet",
- "GIS":"General Mills",
- "ACN":"Accenture",
- "DRI":"Darden Restaurants",
- "CCL":"Carnival Corporation",
- "CUK":"Carnival plc",
+ "PAYX":"Paychex",
+ "KBH":"KB Home",
 }
 
 # Candidate correlation peers: same-group reporters + US ETFs (connector result-size limits).
-_X = {'ORCL': ['MU', 'ACN', 'FDS', 'BB', 'JBL', 'QQQ', 'SMH', 'IGV'], 'MU': ['ORCL', 'ACN', 'FDS', 'BB', 'JBL', 'QQQ', 'SMH', 'IGV'], 'ACN': ['ORCL', 'MU', 'FDS', 'BB', 'JBL', 'QQQ', 'SMH', 'IGV'], 'FDS': ['ORCL', 'MU', 'ACN', 'BB', 'JBL', 'QQQ', 'SMH', 'IGV'], 'BB': ['ORCL', 'MU', 'ACN', 'FDS', 'JBL', 'QQQ', 'SMH', 'IGV'], 'JBL': ['ORCL', 'MU', 'ACN', 'FDS', 'BB', 'QQQ', 'SMH', 'IGV', 'HEI', 'NDSN', 'WOR', 'TTC', 'ABM', 'CTAS', 'XLI'], 'HEI': ['NDSN', 'WOR', 'TTC', 'ABM', 'CTAS', 'JBL', 'XLI'], 'NDSN': ['HEI', 'WOR', 'TTC', 'ABM', 'CTAS', 'JBL', 'XLI'], 'WOR': ['HEI', 'NDSN', 'TTC', 'ABM', 'CTAS', 'JBL', 'XLI'], 'TTC': ['HEI', 'NDSN', 'WOR', 'ABM', 'CTAS', 'JBL', 'XLI'], 'ABM': ['HEI', 'NDSN', 'WOR', 'TTC', 'CTAS', 'JBL', 'XLI'], 'CTAS': ['HEI', 'NDSN', 'WOR', 'TTC', 'ABM', 'JBL', 'XLI'], 'LEN': ['MLKN', 'KMX', 'NKE', 'GIS', 'DRI', 'CCL', 'CUK', 'XLY', 'XLP', 'XHB'], 'MLKN': ['LEN', 'KMX', 'NKE', 'GIS', 'DRI', 'CCL', 'CUK', 'XLY', 'XLP', 'XHB'], 'KMX': ['LEN', 'MLKN', 'NKE', 'GIS', 'DRI', 'CCL', 'CUK', 'XLY', 'XLP', 'XHB'], 'NKE': ['LEN', 'MLKN', 'KMX', 'GIS', 'DRI', 'CCL', 'CUK', 'XLY', 'XLP', 'XHB'], 'GIS': ['LEN', 'MLKN', 'KMX', 'NKE', 'DRI', 'CCL', 'CUK', 'XLY', 'XLP', 'XHB'], 'DRI': ['LEN', 'MLKN', 'KMX', 'NKE', 'GIS', 'CCL', 'CUK', 'XLY', 'XLP', 'XHB'], 'CCL': ['LEN', 'MLKN', 'KMX', 'NKE', 'GIS', 'DRI', 'CUK', 'XLY', 'XLP', 'XHB'], 'CUK': ['LEN', 'MLKN', 'KMX', 'NKE', 'GIS', 'DRI', 'CCL', 'XLY', 'XLP', 'XHB'], 'KMTS': ['XLV']}
+_X = {'PAYX': ['QQQ', 'IGV', 'XLK'], 'KBH': ['XHB', 'ITB', 'XLY']}
 PEERS = {s: sorted(set(_X.get(s, [])) | {"SPY"} - {s}) for s in TICKERS}
 ETFS = {"SPY","QQQ","IWM","DIA","XLF","KRE","KBE","KIE","XLI","XLE","XLV","XLK","XLY","XLP","XLU","XLB","XLC","SMH","IGV","IHI",
         "ITA","JETS","IYT","OIH","AMLP","XME","XHB","ITB","EUFN","EWW","GDX","GLD","TAN","ICLN","ARKK"}
@@ -86,7 +67,7 @@ FEATURED = []       # e.g. ["NFLX","TSLA"]; empty = the two largest reporters by
 
 # Cross-check notes (checked against a public calendar for missing names; only Robinhood data is published).
 CROSSCHECK_NOTES = [
- "Names come from Robinhood's high-market-cap earnings calendar for Dec 14 - Dec 18 (one day per call, none truncated), curated to notable companies; a Robinhood per-ticker calendar lookup for other widely followed names (e.g. FDX, PAYX, CAG, JEF, KBH, LW, DAL) showed no report this week, and smaller names that did report (FCEL, WGO) were not selected. Foreign issuers on the calendar are removed by the US-only rule (ACN, BB, CUK); CUK's Robinhood instrument is inactive. Nasdaq's calendar was not consulted. Only Robinhood data is published.",
+ "Christmas week: US markets close early (1:00 PM ET) on Thu Dec 24 and are closed on Fri Dec 25. Names come from Robinhood's earnings calendar for Dec 21 - Dec 25, 2026 (one day per call, both with and without the high-market-cap filter; none truncated), which lists PAYX and KBH plus smaller names (RFIL, SRXH and micro-caps) that were not selected, as in prior weeks. A Robinhood symbol-filtered calendar lookup for other widely followed names (e.g. FDX, CAG, JEF, LW, DAL, AYI, APOG, NEOG, SCHL, STZ) showed no report this week. Nasdaq's calendar could not be loaded for the cross-check this week (requests timed out); public weekly earnings previews list only PAYX and KBH as large reporters. Only Robinhood data is published.",
 ]
 
 def et(s):
