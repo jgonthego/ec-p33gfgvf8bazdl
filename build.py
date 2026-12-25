@@ -403,6 +403,8 @@ def _ensure_i(w):
 def anticipated_body(w):
     _ensure_i(w)
     rk = [r for r in w["rows"] if r.get("anticipated_rank")]
+    if not w["rows"]:
+        return "<div class='card'><h2>Most anticipated</h2><p>n/a — no notable companies are scheduled to report this week, so no ranking is shown.</p></div>"
     if not rk:
         return "<div class='card'><h2>Most anticipated</h2><p>n/a — options-activity data was not available this week, so no ranking is shown.</p></div>"
     rk.sort(key=lambda r: r["anticipated_rank"])
@@ -435,6 +437,8 @@ def sector_svg(groups):
 
 def sectors_body(w):
     _ensure_i(w)
+    if not w["rows"]:
+        return "<div class='card'><h2>Earnings by sector</h2><p>n/a — no notable companies are scheduled to report this week.</p></div>"
     g = {}
     for r in w["rows"]: g.setdefault((r.get("profile") or {}).get("sector") or "Sector n/a", []).append(r)
     key = lambda r: (r.get("anticipated_rank") or 999, -r["move_pct"])
@@ -526,7 +530,7 @@ def main():
     open(f"{DOCS}/index.html","w").write(page(f"{SITE_NAME} — Earnings This Week & Expected Moves",
         f"Free weekly earnings calendar: this week's notable reports, before/after market timing and options-implied expected moves.",
         "/", week_body(cur, "t/").replace('href="data.json"', f'href="weeks/{cur["week_of"]}/data.json"'), 0))
-    if has_cards(cur):   # per-ticker earnings-watch pages for the current week
+    if has_cards(cur) or not cur["rows"]:   # per-ticker pages; empty weeks still get the ranking/sector pages so nav links resolve
         os.makedirs(f"{DOCS}/t")
         for r in cur["rows"]:
             t = f"{r['name']} ({r['symbol']}) Earnings Watch: Implied Move, Latest Quarter & Correlated Stocks | {SITE_NAME}"
@@ -534,7 +538,7 @@ def main():
                     f"(±${r['move_usd']:,.2f}); latest-quarter figures and most-correlated stocks.")
             open(f"{DOCS}/t/{r['symbol']}.html","w").write(page(t, desc, f"/t/{r['symbol']}.html", ticker_body(r, cur), 1))
             urls.append(f"/t/{r['symbol']}.html")
-    if has_cards(cur):
+    if has_cards(cur) or not cur["rows"]:
         open(f"{DOCS}/anticipated.html","w").write(page(f"Most Anticipated Earnings This Week (Options Activity) | {SITE_NAME}",
             f"This week's earnings reporters ranked by options open interest plus volume.", "/anticipated.html", anticipated_body(cur), 0))
         open(f"{DOCS}/sectors.html","w").write(page(f"Earnings This Week by Sector | {SITE_NAME}",
@@ -567,8 +571,11 @@ def main():
             s = [f"{r['symbol']} (±{r['move_pct']:.1f}%)" for r in rows if r["report_date"]==d and r["timing"]==t]
             if s: lines.append(f"- {t}: " + ", ".join(s))
         lines.append("")
-    lines += ["⚑ No weekly expiration listed; nearest monthly used, so the figure likely overstates the earnings-only move.", "",
-      f"Full sortable table: {SITE_URL}/weeks/{cur['week_of']}/", "",
+    if any(r.get("note") for r in rows):
+        lines += ["⚑ No weekly expiration listed; nearest monthly used, so the figure likely overstates the earnings-only move.", ""]
+    else:
+        lines += [""]
+    lines += [f"Full sortable table: {SITE_URL}/weeks/{cur['week_of']}/", "",
       f"Source: {cur['source']}, retrieved {cur['retrieved']}. Data may be delayed. {cur['method']}", "",
       *([] if LICENSE_CLEARED else ["> HOLD: do not send until data-source permission is confirmed (see MAINTENANCE.md).", ""]),
       "<!-- SPONSOR SLOT: intentionally empty -->", "",

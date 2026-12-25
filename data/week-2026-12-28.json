@@ -1,0 +1,13 @@
+{
+  "week_of": "2026-12-28",
+  "retrieved": "Dec 25, 2026, 6:20 PM ET",
+  "source": "Robinhood market data",
+  "method": "Expected move = (ATM call mid + ATM put mid) for the first expiration on or after the report date (strictly after it for after-close or unconfirmed-time reports, since a same-day expiry settles before the release), divided by the stock's last regular-session trade price. Mid = (bid+ask)/2.",
+  "selection": "Notable, widely held, or high-volume US-domiciled companies reporting this week, curated by hand (US = headquartered in a US state per Robinhood's company profile; foreign issuers and ADRs are excluded).",
+  "rows": [],
+  "gaps": [],
+  "calendar_notes": [
+    "New Year's week: US markets are closed on Fri Jan 1, 2027. Robinhood's earnings calendar for Dec 28, 2026 - Jan 1, 2027 (one day per call, both with and without the high-market-cap filter; the full-week call was not truncated) lists no high-market-cap reporters. The names it does list are small or foreign (GWHTQ, PRPH, ENGN, DRCT, JOB, KPTIQ, DPU, GMHS, MBAI, DFSC, CETX, AVXL, IDWM, MENS); the largest US-headquartered name among them is Anavex (AVXL), about $70 million market cap, and those smaller names were not selected, as in prior weeks. A Robinhood symbol-filtered calendar lookup for widely followed names found no report this week. Nasdaq's public calendar, used only as a cross-check, lists some larger names on these dates (including DRVN, HUBG, BHP and QUIT), but Robinhood places those reports on other dates (DRVN, HUBG and several others on Jan 8, 2027, tentative; QUIT next on Mar 23, 2027; BHP next on Feb 15, 2027), so they were not added. Only Robinhood data is published. No notable US-domiciled reporter was selected."
+  ],
+  "excluded": []
+}

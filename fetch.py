@@ -40,12 +40,10 @@ MAX_STRIKE_DIST, LONG_GAP_DAYS = 0.05, 8
 
 # Curated notable / high-volume names (edit weekly). Name shown on page.
 TICKERS = {
- "PAYX":"Paychex",
- "KBH":"KB Home",
 }
 
 # Candidate correlation peers: same-group reporters + US ETFs (connector result-size limits).
-_X = {'PAYX': ['QQQ', 'IGV', 'XLK'], 'KBH': ['XHB', 'ITB', 'XLY']}
+_X = {}
 PEERS = {s: sorted(set(_X.get(s, [])) | {"SPY"} - {s}) for s in TICKERS}
 ETFS = {"SPY","QQQ","IWM","DIA","XLF","KRE","KBE","KIE","XLI","XLE","XLV","XLK","XLY","XLP","XLU","XLB","XLC","SMH","IGV","IHI",
         "ITA","JETS","IYT","OIH","AMLP","XME","XHB","ITB","EUFN","EWW","GDX","GLD","TAN","ICLN","ARKK"}
@@ -67,7 +65,7 @@ FEATURED = []       # e.g. ["NFLX","TSLA"]; empty = the two largest reporters by
 
 # Cross-check notes (checked against a public calendar for missing names; only Robinhood data is published).
 CROSSCHECK_NOTES = [
- "Christmas week: US markets close early (1:00 PM ET) on Thu Dec 24 and are closed on Fri Dec 25. Names come from Robinhood's earnings calendar for Dec 21 - Dec 25, 2026 (one day per call, both with and without the high-market-cap filter; none truncated), which lists PAYX and KBH plus smaller names (RFIL, SRXH and micro-caps) that were not selected, as in prior weeks. A Robinhood symbol-filtered calendar lookup for other widely followed names (e.g. FDX, CAG, JEF, LW, DAL, AYI, APOG, NEOG, SCHL, STZ) showed no report this week. Nasdaq's calendar could not be loaded for the cross-check this week (requests timed out); public weekly earnings previews list only PAYX and KBH as large reporters. Only Robinhood data is published.",
+ "New Year's week: US markets are closed on Fri Jan 1, 2027. Robinhood's earnings calendar for Dec 28, 2026 - Jan 1, 2027 (one day per call, both with and without the high-market-cap filter; the full-week call was not truncated) lists no high-market-cap reporters. The names it does list are small or foreign (GWHTQ, PRPH, ENGN, DRCT, JOB, KPTIQ, DPU, GMHS, MBAI, DFSC, CETX, AVXL, IDWM, MENS); the largest US-headquartered name among them is Anavex (AVXL), about $70 million market cap, and those smaller names were not selected, as in prior weeks. A Robinhood symbol-filtered calendar lookup for widely followed names found no report this week. Nasdaq's public calendar, used only as a cross-check, lists some larger names on these dates (including DRVN, HUBG, BHP and QUIT), but Robinhood places those reports on other dates (DRVN, HUBG and several others on Jan 8, 2027, tentative; QUIT next on Mar 23, 2027; BHP next on Feb 15, 2027), so they were not added. Only Robinhood data is published. No notable US-domiciled reporter was selected.",
 ]
 
 def et(s):
